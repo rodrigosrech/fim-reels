@@ -1,7 +1,22 @@
-# Configurar (uma vez por pessoa, ~15 min)
+# Configurar (uma vez por pessoa)
 
 Cada pessoa usa a própria conta Claude, a própria conta GitHub e a **própria chave da Gemini** (a voz). Tudo roda na nuvem, em
-sessões do Claude Code na web (claude.ai/code), no celular ou no computador. Nada precisa ser instalado na máquina de ninguém.
+sessões do Claude Code em **claude.ai/code** (no navegador ou no app do Claude). Nada é instalado no computador de ninguém
+(o instalador é para as máquinas Linux da nuvem; não rode no seu Mac ou PC).
+
+## Jeito rápido (recomendado, ~10 min)
+1. Aceite o convite do repositório no GitHub (o dono manda; ver o passo 1 abaixo).
+2. Entre em **claude.ai/code** e conecte o GitHub em **https://claude.ai/connect-github**.
+3. Abra uma sessão nova com o repositório **rodrigosrech/fim-reels** e cole:
+
+   > Configura o kit fim. nesta conta para eu já sair produzindo os Reels. Siga a skill configurar-kit do repositório
+   > rodrigosrech/fim-reels (.claude/skills/configurar-kit/SKILL.md): instala o kit, cria o meu ambiente fim-reels, me pede a chave da
+   > Gemini pelo formulário seguro (nunca no chat), testa a voz e o render e confere se eu consigo salvar no GitHub. No fim, me diz o
+   > que ficou pronto e o que falta eu fazer.
+
+4. Aprove o que o Claude pedir (o ambiente novo, o formulário da chave). A chave da Gemini se cria em aistudio.google.com, de graça.
+
+O passo a passo abaixo é o mesmo, feito à mão: use se algo do jeito rápido não funcionar.
 
 ## 1. Acesso ao repositório (o dono do repositório faz)
 1. No GitHub, no repositório `fim-reels`: **Settings → Collaborators → Add people**, e convide o usuário GitHub da pessoa.
@@ -36,7 +51,7 @@ No claude.ai/code, no menu do ambiente (no topo da sessão), crie um ambiente no
 
 ## 5. Primeira sessão
 1. Nova sessão com o repositório `fim-reels` e o ambiente `fim-reels`.
-2. Peça: **"confere se o kit está pronto"**. O Claude olha a instalação e testa a voz com um pedido curto.
+2. Peça: **"confere se o kit está pronto"** (ou `/configurar-kit`). O Claude olha a instalação e testa a voz com um pedido curto.
 3. Pronto. Para um vídeo: **`/novo-criativo`** e mande a referência (veja o `README.md`).
 
 ## Se algo der errado

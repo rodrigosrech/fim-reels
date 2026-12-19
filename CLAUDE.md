@@ -9,6 +9,10 @@ mesmo estilo** dos que já foram aprovados. O modelo é o Criativo 05 «Desliga�
 
 Fale com a pessoa em português do Brasil, de forma direta e curta.
 
+## Primeira sessão de alguém (ou "configura o kit")
+Use a skill **`/configurar-kit`** (`.claude/skills/configurar-kit/SKILL.md`): instala, cria o ambiente `fim-reels`, pede a chave da
+Gemini pelo formulário seguro, testa a voz, o render e o acesso ao GitHub.
+
 ## Para fazer um vídeo novo
 Use a skill **`/novo-criativo`** (`.claude/skills/novo-criativo/SKILL.md`): ela tem o passo a passo completo, do roteiro à entrega.
 Leia antes, sempre: `metodo/diretrizes.md` (o feedback acumulado dos sócios) e as regras abaixo.

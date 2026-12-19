@@ -5,8 +5,9 @@ consigam produzir no mesmo padrão. Quem produz é o Claude (Claude Code na nuve
 referência, aprova o roteiro e confere o vídeo.
 
 ## Começar
-1. Configure a sua conta uma vez: **[`setup/CONFIGURAR.md`](setup/CONFIGURAR.md)** (acesso ao repositório, chave da Gemini, ambiente).
-2. Abra uma sessão no claude.ai/code com o repositório `fim-reels` e o ambiente `fim-reels`.
+1. Configure a sua conta uma vez: **[`setup/CONFIGURAR.md`](setup/CONFIGURAR.md)**. O jeito rápido é abrir uma sessão no
+   claude.ai/code com este repositório e colar o prompt de lá: o Claude instala tudo, cria o seu ambiente e pede a sua chave da Gemini.
+2. Depois, para cada vídeo: uma sessão no claude.ai/code com o repositório `fim-reels` e o ambiente `fim-reels`.
 
 ## Fazer um vídeo
 1. Digite **`/novo-criativo`** e mande o Reels de referência: o link, o vídeo ou a transcrição. Diga se tem algo especial
