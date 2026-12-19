@@ -1,0 +1,197 @@
+{
+ "voice": "Charon",
+ "model": "gemini-3.8-flash-tts",
+ "profile": "# AUDIO PROFILE\nA 30-year-old guy from São Paulo, Brazil, recording a voice message on his phone for a friend.\n\n## THE SCENE\nAt home at night, phone close to the mouth, relaxed, half-smiling at how ridiculous the situation is.\n\n### DIRECTOR'S NOTES\nLanguage: Brazilian Portuguese with a natural, casual São Paulo accent — the way people actually talk, not a dubbing or announcer voice.\nDelivery: conversational and loose. The irony is in the smile of the voice, never in exaggerated emphasis. Sentences flow into each other like real speech; no dramatic pauses at every full stop. Normal everyday speed.\n{extra}Only speak the transcript below.\n\n#### TRANSCRIPT\n",
+ "chunks": [
+  {
+   "id": "A",
+   "extra": "",
+   "lines": [
+    {
+     "id": "v01",
+     "text": "Ei. Você aí, rolando."
+    },
+    {
+     "id": "v02",
+     "text": "Essa é a sua interrupção de feed."
+    },
+    {
+     "id": "v03",
+     "text": "Parabéns. Você chegou no fim do feed."
+    },
+    {
+     "id": "v04",
+     "text": "Brincadeira. Ele não tem fim."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "extra": "",
+   "lines": [
+    {
+     "id": "v05",
+     "text": "Você abriu o app pra responder uma mensagem."
+    },
+    {
+     "id": "v06",
+     "text": "Isso foi há quarenta minutos."
+    },
+    {
+     "id": "v07",
+     "text": "A mensagem continua lá."
+    },
+    {
+     "id": "v08",
+     "text": "Desde então, você viu uma receita que nunca vai fazer,"
+    },
+    {
+     "id": "v09",
+     "text": "um cachorro de óculos"
+    },
+    {
+     "id": "v10",
+     "text": "e metade de uma briga de casal."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "extra": "",
+   "lines": [
+    {
+     "id": "v11",
+     "text": "Você não tá rolando o feed."
+    },
+    {
+     "id": "v12",
+     "text": "O feed tá rolando você."
+    },
+    {
+     "id": "v13",
+     "text": "E não é falta de força de vontade."
+    },
+    {
+     "id": "v14",
+     "text": "Tem gente muito inteligente sendo paga pra você não parar."
+    },
+    {
+     "id": "v15",
+     "text": "Cada vídeo pode ser o bom."
+    },
+    {
+     "id": "v16",
+     "text": "Igual caça-níquel."
+    },
+    {
+     "id": "v17",
+     "text": "E sem fim, seu cérebro nunca ouve: acabou."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "extra": "",
+   "lines": [
+    {
+     "id": "v18",
+     "text": "Protocolo de interrupção do feed."
+    },
+    {
+     "id": "v19",
+     "text": "Agora."
+    },
+    {
+     "id": "v20",
+     "text": "Tira o olho da tela. Olha pra longe."
+    },
+    {
+     "id": "v21",
+     "text": "Eu conto."
+    }
+   ]
+  },
+  {
+   "id": "K",
+   "extra": "Here he counts down slowly and calmly, with about one second of silence between the numbers.\n",
+   "lines": [
+    {
+     "id": "v22",
+     "text": "Cinco."
+    },
+    {
+     "id": "v23",
+     "text": "Quatro."
+    },
+    {
+     "id": "v24",
+     "text": "Três."
+    },
+    {
+     "id": "v25",
+     "text": "Dois."
+    },
+    {
+     "id": "v26",
+     "text": "Um."
+    }
+   ]
+  },
+  {
+   "id": "J",
+   "extra": "",
+   "lines": [
+    {
+     "id": "v27",
+     "text": "Pronto. Voltou."
+    },
+    {
+     "id": "v28",
+     "text": "Claro que voltou."
+    },
+    {
+     "id": "v29",
+     "text": "É disso que a gente tá falando."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "extra": "No laughing and no added sounds: speak only the words of the transcript.\n",
+   "lines": [
+    {
+     "id": "v30",
+     "text": "Você não precisa sair das redes."
+    },
+    {
+     "id": "v31",
+     "text": "O Direct fica. Os amigos ficam."
+    },
+    {
+     "id": "v32",
+     "text": "O que sai é o feed que não acaba."
+    },
+    {
+     "id": "v33",
+     "text": "O feed não tem fim."
+    },
+    {
+     "id": "v34",
+     "text": "A gente tem."
+    },
+    {
+     "id": "v35",
+     "text": "Comenta \"fim\" que a gente te manda o link da fila de espera no Direct."
+    },
+    {
+     "id": "v36",
+     "text": "E começa dois mil e vinte e sete sem feed infinito."
+    },
+    {
+     "id": "v37",
+     "text": "Depois, fecha o app."
+    }
+   ]
+  }
+ ]
+}

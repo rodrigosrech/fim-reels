@@ -1,0 +1,236 @@
+[
+ {
+  "id": "v01",
+  "t0": 0.38,
+  "t1": 1.88,
+  "text": "Ei, dedão no automático."
+ },
+ {
+  "id": "v02",
+  "t0": 1.9,
+  "t1": 4.08,
+  "text": "Essa é a sua interrupção de feed."
+ },
+ {
+  "id": "v03",
+  "t0": 4.1,
+  "t1": 8.43,
+  "text": "Parabéns. Você chegou oficialmente no fim do feed."
+ },
+ {
+  "id": "v04",
+  "t0": 8.45,
+  "t1": 10.93,
+  "text": "O algoritmo tá te dando vídeo de colherzinha,"
+ },
+ {
+  "id": "v05",
+  "t0": 10.95,
+  "t1": 14.44,
+  "text": "e o seu cérebro tá igual criança depois do quinto brigadeiro."
+ },
+ {
+  "id": "v06",
+  "t0": 14.46,
+  "t1": 16.26,
+  "text": "Você não tá descansando."
+ },
+ {
+  "id": "v07",
+  "t0": 16.38,
+  "t1": 18.99,
+  "text": "Você tá maratonando receita que nunca vai fazer"
+ },
+ {
+  "id": "v08",
+  "t0": 19.01,
+  "t1": 21.5,
+  "text": "e metade de briga de desconhecido."
+ },
+ {
+  "id": "v09",
+  "t0": 21.52,
+  "t1": 23.8,
+  "text": "Você tá tomando um banho de dopamina"
+ },
+ {
+  "id": "v10",
+  "t0": 23.85,
+  "t1": 27.8,
+  "text": "e se perguntando por que não consegue ler três páginas sem pegar o celular."
+ },
+ {
+  "id": "v11",
+  "t0": 27.82,
+  "t1": 30.91,
+  "text": "Se você ainda tá rolando, não é porque tá bom."
+ },
+ {
+  "id": "v12",
+  "t0": 30.93,
+  "t1": 32.73,
+  "text": "É porque não acaba."
+ },
+ {
+  "id": "v13",
+  "t0": 33.23,
+  "t1": 36.9,
+  "text": "Você não tá rolando o feed. O feed tá rolando você."
+ },
+ {
+  "id": "v15",
+  "t0": 36.92,
+  "t1": 41.37,
+  "text": "Então é isso que a gente vai fazer agora, antes que o seu dedão peça demissão."
+ },
+ {
+  "id": "v17",
+  "t0": 42.92,
+  "t1": 46.75,
+  "text": "Isso se chama Protocolo de Interrupção de Feed."
+ },
+ {
+  "id": "v18",
+  "t0": 46.77,
+  "t1": 49.62,
+  "text": "Primeiro: vira o celular com a tela pra baixo."
+ },
+ {
+  "id": "v19",
+  "t0": 49.82,
+  "t1": 52.88,
+  "text": "É, continua me ouvindo. Mas vira o celular."
+ },
+ {
+  "id": "v20",
+  "t0": 52.98,
+  "t1": 57.6,
+  "text": "Agora olha em volta. Acha cinco coisas que não têm tela."
+ },
+ {
+  "id": "v21",
+  "t0": 57.62,
+  "t1": 59.27,
+  "text": "O carregador não conta."
+ },
+ {
+  "id": "v22",
+  "t0": 59.29,
+  "t1": 65.26,
+  "text": "Agora fala em voz alta: quatro cores, três texturas, dois sons e um cheiro."
+ },
+ {
+  "id": "v23",
+  "t0": 65.51,
+  "t1": 69.43,
+  "text": "Isso se chama orientação. Lembra o seu cérebro que você tá aqui."
+ },
+ {
+  "id": "v24",
+  "t0": 69.45,
+  "t1": 71.38,
+  "text": "Você não mora dentro do feed."
+ },
+ {
+  "id": "v25",
+  "t0": 71.4,
+  "t1": 74.8,
+  "text": "Agora junta as palmas das mãos e aperta com força."
+ },
+ {
+  "id": "v26",
+  "t0": 74.82,
+  "t1": 79.55,
+  "text": "Segura. Aperta mais. E solta. Dá uma chacoalhadinha."
+ },
+ {
+  "id": "v28",
+  "t0": 79.7,
+  "t1": 83.19,
+  "text": "Pronto. Pode desvirar o celular. Se é que você virou."
+ },
+ {
+  "id": "v29",
+  "t0": 83.21,
+  "t1": 86.2,
+  "text": "Como eu sou nerd, vou te contar por que isso funciona."
+ },
+ {
+  "id": "v30",
+  "t0": 86.22,
+  "t1": 89.95,
+  "text": "O feed funciona igual caça-níquel: cada vídeo pode ser o bom."
+ },
+ {
+  "id": "v31",
+  "t0": 89.97,
+  "t1": 93.73,
+  "text": "E ele não acaba. Livro tem última página. Série tem crédito."
+ },
+ {
+  "id": "v33",
+  "t0": 93.75,
+  "t1": 96.85,
+  "text": "O feed não. Seu cérebro nunca ouve: acabou."
+ },
+ {
+  "id": "v34",
+  "t0": 96.87,
+  "t1": 100.79,
+  "text": "Esse reset faz o que o feed nunca faz: põe um ponto final."
+ },
+ {
+  "id": "v35",
+  "t0": 101.84,
+  "t1": 104.91,
+  "text": "Você não foi feito pra ser caçamba de vídeo curto."
+ },
+ {
+  "id": "v36",
+  "t0": 104.93,
+  "t1": 107.33,
+  "text": "Você é gente. E gente tem limite."
+ },
+ {
+  "id": "v37",
+  "t0": 107.35,
+  "t1": 109.63,
+  "text": "E não, não é falta de força de vontade."
+ },
+ {
+  "id": "v38",
+  "t0": 109.65,
+  "t1": 113.16,
+  "text": "Tem engenheiro muito inteligente sendo pago pra você não parar."
+ },
+ {
+  "id": "v39",
+  "t0": 113.21,
+  "t1": 115.56,
+  "text": "O feed não tem fim. A gente tem."
+ },
+ {
+  "id": "v40",
+  "t0": 115.58,
+  "t1": 121.02,
+  "text": "O fim. tira só o feed infinito. O Direct, os amigos e quem você segue ficam."
+ },
+ {
+  "id": "v41",
+  "t0": 121.04,
+  "t1": 125.99,
+  "text": "Me faz um favor: comenta FIM que a gente te manda o link da fila de espera no Direct."
+ },
+ {
+  "id": "v42",
+  "t0": 126.19,
+  "t1": 129.07,
+  "text": "E começa 2027 sem feed infinito."
+ },
+ {
+  "id": "v43",
+  "t0": 129.09,
+  "t1": 130.98,
+  "text": "Depois, fecha o app."
+ }
+]

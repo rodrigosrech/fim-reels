@@ -1,0 +1,43 @@
+«Desliga» — fim. (Criativo 05)
+Versão 2 (roteiro aprovado em roteiros/05-desliga.md: roteiro viral do sono, fiel ao original, com a chamada do app fim. antes de
+"desliga isso aqui, nem precisa acabar de ouvir"; sem palavrões; mixagem sem ruído). A versão 2 troca o visual pelo design system
+oficial do fim. (v7): fundo Carvão, off-white como única luz, Newsreader e Inter, logos oficiais, grão de filme.
+Vídeo vertical 1080×1920, 60 fps, ≈1min39. Gancho em 3D, animação 2D, trilha e mixagem feitas em código.
+
+Terceiros usados no filme
+-------------------------
+Tipografia
+  Newsreader — The Newsreader Project Authors (Production Type, github.com/productiontype/Newsreader): títulos e frases
+  Inter — The Inter Project Authors (Rasmus Andersson, github.com/rsms/inter): interface, rótulos e legendas
+    (arquivos .woff2 do design system do fim.; licenças de github.com/google/fonts)
+  Montserrat — The Montserrat Project Authors (github.com/JulietaUla/Montserrat), via github.com/google/fonts (legendas do gancho)
+  SIL Open Font License 1.1 (textos completos em fonts/)
+
+3D
+  three.js (MIT License), renderização do gancho (manequim na cama, celular, relógio 01:47), com o pós-processamento da biblioteca.
+
+Voz (narração sintetizada)
+  Gemini TTS (Google), modelo gemini-3.8-flash-tts, voz "Charon", gerada pela Gemini API (plano gratuito),
+  sujeita aos Termos de Serviço da Gemini API. Texto e direção de voz em voice/script_gemini.json.
+
+Instrumentos (amostras), todos CC0 1.0 (domínio público)
+  VS Chamber Orchestra: Community Edition (Versilian Studios) — piano vertical, violino, violinos, violas, violoncelos, contrabaixo,
+    trompa, trombone, tuba, tímpanos, bumbo sinfônico
+  Versilian Community Sample Library (Versilian Studios) — gran cassa, harpa, glockenspiel, marimba, vibrafone
+  FreePats project (freepats.zenvoid.org) — kalimba
+
+Efeitos sonoros (rolagem do feed, elástico, relógio, botão, tela desligando, cliques e graves): tons puros (senoides)
+sintetizados em código para este filme. Sem ruído, sopro ou chiado.
+
+Dado citado ("você precisa de pelo menos umas sete, oito horas de sono")
+  Watson, N. F. et al. (2015). "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the American Academy
+  of Sleep Medicine and Sleep Research Society". Sleep 38(6), 843–844. (Adultos: 7 horas ou mais por noite, regularmente.)
+  Hirshkowitz, M. et al. (2015). "National Sleep Foundation's sleep time duration recommendations". Sleep Health 1(1), 40–43.
+  (Adultos de 26 a 64 anos: 7 a 9 horas.)
+
+Marca
+  fim. — design system v7 (ajuste de 25/11, Cauã): cores, tipografia, grão, regras de logo e de movimento.
+  Wordmark "fim." e símbolo do infinito com ruptura: arquivos oficiais (brand/wordmark-offwhite.svg, brand/simbolo-offwhite.svg),
+  desenhados no filme a partir dos próprios traços dos arquivos (tools/brand.py → src/brand.js). Símbolo e wordmark nunca lado a lado:
+  o símbolo aparece sozinho no fim do feed e no movimento-assinatura; o vídeo assina só com a wordmark.
+  Apps: selos com as siglas em Newsreader itálico ("Ig", "Yt", "Tt", "Fb"), como no design system; nenhum logo real de plataforma.

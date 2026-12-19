@@ -1,0 +1,19 @@
+# gerado pelo build.sh (refeito a cada build)
+out/
+stills/
+entrega/
+film.js
+*.mp4
+*.mov
+*.m4a
+__pycache__/
+*.pyc
+.DS_Store
+# a biblioteca e as ferramentas ficam ao lado do kit, nunca dentro
+lemo-opuscar/
+fim-tools/
+node_modules/
+.venv/
+# segredos: nunca no repositório
+.env
+*.key

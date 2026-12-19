@@ -1,0 +1,93 @@
+{
+ "voice": "Charon",
+ "model": "gemini-3.8-flash-tts",
+ "profile": "# AUDIO PROFILE\nA calm man in his thirties from São Paulo, Brazil, narrating a short emotional video, close to the microphone, in a quiet room at night.\n\n## THE SCENE\nHe is not selling anything. He talks to one person, slowly, like saying out loud a truth they both already know.\n\n### DIRECTOR'S NOTES\nLanguage: natural Brazilian Portuguese from São Paulo, everyday words, never formal.\nDelivery: calm, low and deliberate, cinematic and intimate. Each short sentence lands on its own, with a clear pause after it. A little weight on the key words (volta, saber, fazer, depois, anos, eu podia ter, você). Quiet tension under the calm, like the music is building behind him; no announcer voice, no preaching: warm, sure and quiet.\n{extra}Speak every word of the transcript, in order, without skipping or adding words.\n\n#### TRANSCRIPT\n",
+ "chunks": [
+  {
+   "id": "A",
+   "extra": "The first sentence opens the video like a curiosity clip: intriguing, unhurried, with a short pause before \"ela volta\". Then the list \"Você sabe que devia…\" is said in pairs: the first half calm, a short beat, the second half flat and short.\n",
+   "lines": [
+    {
+     "id": "l01",
+     "text": "Quando você atira uma bala dentro de um tubo redondo, ela volta."
+    },
+    {
+     "id": "l02",
+     "text": "Mas não é a bala que te machuca."
+    },
+    {
+     "id": "l03",
+     "text": "O que machuca de verdade é saber exatamente o que fazer e mesmo assim fazer o contrário."
+    },
+    {
+     "id": "l04",
+     "text": "Você sabe que devia estudar. Você rola o feed."
+    },
+    {
+     "id": "l05",
+     "text": "Você sabe que devia ir embora. Você fica."
+    },
+    {
+     "id": "l06",
+     "text": "Você sabe que devia começar. Você espera a segunda-feira."
+    },
+    {
+     "id": "l07",
+     "text": "E cada \"depois\" é mais um tiro dentro do tubo."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "extra": "In \"Psicólogos mediram isso\", \"mediram\" is the past tense (me-DI-ram, they measured), stressed on DI. This part builds slowly toward the moment everything comes back; \"eu podia ter\" is said softly, almost to himself, after a short pause; the last sentence is quiet and plain.\n",
+   "lines": [
+    {
+     "id": "l08",
+     "text": "Psicólogos mediram isso."
+    },
+    {
+     "id": "l09",
+     "text": "Quase metade das pessoas que planejavam agir nunca agiu."
+    },
+    {
+     "id": "l10",
+     "text": "Os tiros não te acertam hoje."
+    },
+    {
+     "id": "l11",
+     "text": "Eles ficam girando em silêncio por anos."
+    },
+    {
+     "id": "l12",
+     "text": "E aí voltam todos de uma vez, em forma de: eu podia ter."
+    },
+    {
+     "id": "l13",
+     "text": "E só volta porque foi você que atirou."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "extra": "In this last part he explains a new app his team made, still calm and sure, a little warmer; \"fim\" is said as the Portuguese word fim, and FIM in the last line is that same word, said clearly.\n",
+   "lines": [
+    {
+     "id": "l14",
+     "text": "Então para de atirar no tubo e começa dois mil e vinte e sete da forma certa."
+    },
+    {
+     "id": "l15",
+     "text": "Por isso a gente criou o fim: um aplicativo que tira os Reels, os Shorts e o \"Para você\" do Instagram, do YouTube, do TikTok e do Facebook."
+    },
+    {
+     "id": "l16",
+     "text": "O Direct, os amigos e quem você segue continuam lá. Só sai o feed infinito."
+    },
+    {
+     "id": "l17",
+     "text": "Comenta FIM aqui embaixo que a gente te manda o link da fila de espera no Direct."
+    }
+   ]
+  }
+ ]
+}

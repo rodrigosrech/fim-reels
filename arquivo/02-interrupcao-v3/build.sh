@@ -1,0 +1,45 @@
+#!/bin/sh
+# One command: «Interrupção de feed» (fim.), Stick-figure Explainer, 1080×1920, 60 fps, ≈140 s.
+#   sh films/fim-v3/build.sh     fonts (if missing), voice (if missing), timeline, events, picture,
+#                                         score + voice mix, subtitles, master (−14 LUFS), reading check, poster
+# Run from anywhere; LIB defaults to the library root two folders up. mux.sh needs ffmpeg 7 or newer on PATH.
+set -e
+HERE=$(cd "$(dirname "$0")" && pwd)
+LIB=${LIB:-$(cd "$HERE/../.." && pwd)}
+export LIB
+[ -f "$LIB/core/render/video.mjs" ] || { echo "set LIB to the library folder"; exit 1; }
+PY="$LIB/.venv/bin/python"
+NAME=fim-interrupcao-v3
+SIZE=1080x1920
+WORKERS=${WORKERS:-3}
+cd "$LIB"
+
+# font (OFL): Jost from github.com/google/fonts
+if [ ! -f "$HERE/fonts/Jost.ttf" ]; then
+  mkdir -p "$HERE/fonts"
+  curl -sfL -o "$HERE/fonts/Jost.ttf" "https://raw.githubusercontent.com/google/fonts/main/ofl/jost/Jost%5Bwght%5D.ttf"
+fi
+
+# voice: Gemini TTS, voice "Charon" (voice/script_gemini.json): one take per chunk, cut into one WAV per line.
+# The raw takes are kept in voice/gemini_raw/ (no API call while they are there; a new take needs GEMINI_API_KEY and ffmpeg on PATH);
+# the cut points in voice/gemini_raw/cuts.json were checked by speech recognition (tools/align_cuts.py, needs a Whisper model).
+if [ ! -f "$HERE/voice/v01.wav" ] || [ ! -f "$HERE/voice/v43.wav" ]; then
+  "$PY" "$HERE/tools/gemini_voice.py"
+fi
+
+# timeline (voice durations → timeline.js + subs.json), events, picture
+"$PY" "$HERE/tools/timeline.py"
+node core/render/events.mjs "$HERE" --size $SIZE
+node core/render/video.mjs "$HERE" --fps 60 --workers "$WORKERS" --size $SIZE --out "$HERE/out/video.mp4"
+
+# score + foley + voice, subtitles, master
+"$PY" "$HERE/mix.py"
+"$PY" core/render/srt.py "$HERE/subs.json" "$HERE/subtitles_pt.srt"
+sh core/render/mux.sh "$HERE/out/video.mp4" "$HERE/out/mix.wav" "$HERE/$NAME.mp4" 60 0      # −14 LUFS, no grain
+
+# reading time of every on-screen text
+node core/render/readcheck.mjs "$HERE" --size $SIZE > "$HERE/out/readcheck.txt" && echo "readcheck ok"
+
+# poster: the title card "Interrupção de feed"
+ffmpeg -v error -y -ss 3.6 -i "$HERE/$NAME.mp4" -frames:v 1 -q:v 2 "$HERE/poster.jpg"
+echo "done: $HERE/$NAME.mp4"

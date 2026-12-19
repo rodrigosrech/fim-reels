@@ -1,0 +1,127 @@
+{
+ "voice": "Charon",
+ "model": "gemini-3.8-flash-tts",
+ "profile": "# AUDIO PROFILE\nA man in his thirties from São Paulo, Brazil, talking straight to the camera late at night, close to the microphone, like a friend who ran out of patience with you.\n\n## THE SCENE\nA viral late-night video. He talks to the one person still scrolling in bed who knows they should be asleep. Direct, a little impatient, half-joking, never aggressive, never an announcer.\n\n### DIRECTOR'S NOTES\nLanguage: natural, everyday Brazilian Portuguese from São Paulo, informal (tá, pra, né), the rhythm of someone talking off the cuff.\nPace: FAST. He talks quickly and with energy, like a social-media video sped up: words tight together, only short breaths between sentences, no long pauses, but every word still clear.\nDelivery: punchy and conversational, a little weight on salvar, se liga, favor, desliga, errando.\n{extra}Speak every word of the transcript, in order, without skipping or adding words.\n\n#### TRANSCRIPT\n",
+ "chunks": [
+  {
+   "id": "A",
+   "extra": "This is the opening of the video: catchy, quick and a little smug, like he is about to do you a big favour. \"Esse vídeo você vai salvar\" is said with certainty. \"Então, eu vou esperar vocês tomarem a decisão\" is playful.\n",
+   "lines": [
+    {
+     "id": "l01",
+     "text": "Eu vou fazer um favor pra sociedade, tá? Nesse momento. E pra mim também."
+    },
+    {
+     "id": "l02",
+     "text": "Esse vídeo você vai salvar."
+    },
+    {
+     "id": "l03",
+     "text": "Você vai salvar, não precisa ouvir agora."
+    },
+    {
+     "id": "l04",
+     "text": "Mas você vai salvar pros dias que você tá enrolando no celular e que você quer dormir."
+    },
+    {
+     "id": "l05",
+     "text": "Que você sabe que você precisa dormir e mesmo assim você não consegue sair do celular."
+    },
+    {
+     "id": "l06",
+     "text": "Então, se não é o caso de agora, não escuta agora. Salva, aí depois você volta quando você precisar, tá?"
+    },
+    {
+     "id": "l07",
+     "text": "Então, eu vou esperar vocês tomarem a decisão."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "extra": "\"Agora sim\" starts a firmer energy. \"Se liga. Se liga.\" are two sharp knocks. The list of how he will wake up gets faster and more exasperated; \"que é o quê?\" is a quick rhetorical question; \"Não é, né?\" is dry.\n",
+   "lines": [
+    {
+     "id": "l08",
+     "text": "Agora sim, se você está aqui e você está mexendo no celular e você não está dormindo, você sabe que precisa dormir, se liga. Se liga."
+    },
+    {
+     "id": "l09",
+     "text": "Por que você está fazendo isso com a sua vida?"
+    },
+    {
+     "id": "l10",
+     "text": "Você sabe que amanhã você vai acordar arrependido de ter ficado no celular até mais tarde,"
+    },
+    {
+     "id": "l11",
+     "text": "de não ter dormido, porque você vai acordar com sono, você vai acordar cansado, você vai acordar se sentindo um lixo,"
+    },
+    {
+     "id": "l12",
+     "text": "se sentindo, tipo assim, uma pessoa incompetente, de não conseguir fazer uma tarefa simples, que é o quê? Largar o celular e dormir."
+    },
+    {
+     "id": "l13",
+     "text": "É muito difícil desligar e dormir? Não é, né?"
+    },
+    {
+     "id": "l14",
+     "text": "Não devia nem estar deitado na cama com ele, você não devia nem ter sentado com o celular na mão, deitado na cama com o celular na mão."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "extra": "Here he explains, quickly and clearly, an app his team made, still direct and a little warmer. \"fim\" is said as the Portuguese word fim; FIM in the last line is that same word, said clearly.\n",
+   "lines": [
+    {
+     "id": "l15",
+     "text": "Por isso a gente criou o fim: um aplicativo que tira os Reels, os Shorts e o \"Para você\" do Instagram, do YouTube, do TikTok e do Facebook."
+    },
+    {
+     "id": "l16",
+     "text": "O Direct, os amigos e quem você segue continuam lá. Só sai o feed infinito."
+    },
+    {
+     "id": "l17",
+     "text": "Comenta FIM aqui embaixo, que a gente te manda o link da fila de espera no Direct."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "extra": "\"Então você pode se fazer um favor\" restarts firm and direct. Then quick commands: desliga, toma vergonha na cara, bota seu despertador. \"FIM\" in the last line is the Portuguese word fim, said clearly. The last words get shorter and drier: \"Vai.\" and \"Tchau.\" are short and final.\n",
+   "lines": [
+    {
+     "id": "l18",
+     "text": "Então você pode se fazer um favor. Não é me fazer: se fazer um favor."
+    },
+    {
+     "id": "l19",
+     "text": "Desliga isso aqui, nem precisa acabar de ouvir o que eu tô falando."
+    },
+    {
+     "id": "l20",
+     "text": "Desliga isso aqui agora, toma vergonha na cara, bota seu despertador, vê aí a hora que você precisa acordar, tá?"
+    },
+    {
+     "id": "l21",
+     "text": "Calcula aí seu tempo de sono, que você precisa de pelo menos umas sete, oito horas de sono pra saber, pra conseguir viver, fazer as suas coisas que você precisa fazer, tá?"
+    },
+    {
+     "id": "l22",
+     "text": "Então se faça esse favor aí."
+    },
+    {
+     "id": "l23",
+     "text": "Se você ainda tá vendo isso aqui, você continua errando."
+    },
+    {
+     "id": "l24",
+     "text": "Comenta FIM e desliga. O que você tá fazendo aqui ainda? Vai. Tchau."
+    }
+   ]
+  }
+ ]
+}

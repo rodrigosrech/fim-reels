@@ -1,0 +1,23 @@
+«Interrupção de feed» — fim.
+Vídeo vertical 1080×1920, 60 fps, ≈87 s. Animação, trilha e mixagem feitas em código.
+
+Terceiros usados no filme
+-------------------------
+Tipografia
+  Jost — The Jost Project Authors (github.com/indestructible-type), via github.com/google/fonts
+  SIL Open Font License 1.1 (texto completo em fonts/OFL-jost.txt)
+
+Voz (narração sintetizada)
+  Gemini TTS (Google), modelo gemini-3.8-flash-tts, voz "Charon", gerada pela Gemini API (plano gratuito),
+  sujeita aos Termos de Serviço da Gemini API. Texto e direção de voz em voice/script_gemini.json.
+
+Instrumentos (amostras), todos CC0 1.0 (domínio público)
+  VS Chamber Orchestra: Community Edition (Versilian Studios) — contrabaixo pizzicato, violinos, violas, violoncelos
+  Versilian Community Sample Library (Versilian Studios) — harpa, glockenspiel, marimba, vibrafone
+  FreePats project (freepats.zenvoid.org) — kalimba
+
+Efeitos sonoros (passos, cliques, sopros, impactos) e ruído de sala: sintetizados em código para este filme.
+
+Marca
+  Nome "fim." e símbolo do infinito interrompido: material da marca fim. O símbolo usado aqui é provisório,
+  desenhado em código até a chegada do arquivo oficial; a cor laranja #FF5A1F também é provisória.

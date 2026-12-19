@@ -1,0 +1,121 @@
+{
+ "voice": "Charon",
+ "model": "gemini-3.8-flash-tts",
+ "profile": "# AUDIO PROFILE\nA calm man in his thirties from São Paulo, Brazil, narrating a short reflective video, close to the microphone, in a quiet room at night.\n\n## THE SCENE\nHe is not selling anything. He talks to one person, slowly, like saying out loud a truth they both already know.\n\n### DIRECTOR'S NOTES\nLanguage: natural Brazilian Portuguese from São Paulo, everyday words, never formal.\nDelivery: calm, low and deliberate, cinematic and intimate. Each short sentence lands on its own, with a clear pause after it. A little weight on the key words (metade, centro, inteiro). No drama, no announcer voice, no preaching, no sadness: warm, sure and quiet.\n{extra}Speak every word of the transcript, in order, without skipping or adding words.\n\n#### TRANSCRIPT\n",
+ "chunks": [
+  {
+   "id": "A",
+   "extra": "",
+   "lines": [
+    {
+     "id": "l01",
+     "text": "Você atira uma bala contra uma espada."
+    },
+    {
+     "id": "l02",
+     "text": "Ela se divide em duas."
+    },
+    {
+     "id": "l03",
+     "text": "Mas olha o centro."
+    },
+    {
+     "id": "l04",
+     "text": "Nada encostou nele."
+    },
+    {
+     "id": "l05",
+     "text": "Esse é você."
+    },
+    {
+     "id": "l06",
+     "text": "Todo santo dia."
+    },
+    {
+     "id": "l07",
+     "text": "Você tá jantando com a sua família, e metade de você tá no celular."
+    },
+    {
+     "id": "l08",
+     "text": "Você tá do lado da pessoa que você ama, e metade de você ainda tá repassando o trabalho na cabeça."
+    },
+    {
+     "id": "l09",
+     "text": "Você finalmente senta pra construir o seu projeto, e metade de você tá olhando o de todo mundo."
+    },
+    {
+     "id": "l10",
+     "text": "Duas metades, dois furos, e o centro fica sem nada."
+    },
+    {
+     "id": "l11",
+     "text": "Aí a metade vira hábito, e o hábito vira um ano inteiro em que você só esteve pela metade."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "extra": "",
+   "lines": [
+    {
+     "id": "l12",
+     "text": "Pesquisadores de Harvard mandaram notificações pra mais de duas mil pessoas em momentos aleatórios do dia."
+    },
+    {
+     "id": "l13",
+     "text": "Em quarenta e sete por cento das vezes, a cabeça delas não tava no que elas estavam fazendo."
+    },
+    {
+     "id": "l14",
+     "text": "E isso nunca deixou ninguém mais feliz. Nem quando a cabeça ia pra um lugar bom."
+    },
+    {
+     "id": "l15",
+     "text": "A bala não errou porque era fraca."
+    },
+    {
+     "id": "l16",
+     "text": "Tinha alguma coisa no caminho."
+    },
+    {
+     "id": "l17",
+     "text": "No seu caso, é uma notificação, uma preocupação, um \"e se\"."
+    },
+    {
+     "id": "l18",
+     "text": "Nunca parece que você tá errando."
+    },
+    {
+     "id": "l19",
+     "text": "Parece que você tá só fazendo várias coisas ao mesmo tempo. Até você olhar pro centro e ver que as pessoas que você ama pararam de esperar ali."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "extra": "In this last part he explains a new app his team made, still calm and sure, a little warmer; \"fim\" is said as the Portuguese word fim, and FIM in the last line is that same word, said clearly.\n",
+   "lines": [
+    {
+     "id": "l20",
+     "text": "Então tira a lâmina do caminho e começa dois mil e vinte e sete da forma certa."
+    },
+    {
+     "id": "l21",
+     "text": "Por isso a gente criou o fim: um aplicativo que tira os Reels, os Shorts e o \"Para você\" do Instagram, do YouTube, do TikTok e do Facebook."
+    },
+    {
+     "id": "l22",
+     "text": "O Direct, os amigos e quem você segue continuam lá. Só sai o feed infinito."
+    },
+    {
+     "id": "l23",
+     "text": "Porque bala dividida sempre erra. E só o que está inteiro acerta o centro."
+    },
+    {
+     "id": "l24",
+     "text": "Comenta FIM aqui embaixo que a gente te manda o link da fila de espera no Direct."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>fim. · O tubo</title>
+<style>
+@font-face{font-family:Jost;src:url(fonts/Jost.ttf) format('truetype');font-weight:100 900}
+@font-face{font-family:Montserrat;src:url(fonts/Montserrat.ttf) format('truetype');font-weight:100 900}
+html,body{margin:0;background:#08080A;overflow:hidden}canvas{display:block}
+#stage,#c{position:absolute;left:0;top:0;width:1080px;height:1920px}#stage canvas{width:1080px!important;height:1920px!important}
+</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<div id="stage"></div>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="timeline.js"></script>
+<script src="rig.js"></script>
+<script src="film.js"></script>
+<script src="main.js"></script>
+<script type="module" src="hookentry.js"></script>
+</body></html>

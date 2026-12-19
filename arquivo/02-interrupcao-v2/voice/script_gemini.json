@@ -1,0 +1,215 @@
+{
+ "voice": "Charon",
+ "model": "gemini-3.8-flash-tts",
+ "profile": "# AUDIO PROFILE\nA 30-year-old guy from São Paulo, Brazil, recording a voice message on his phone for a friend.\n\n## THE SCENE\nAt home at night, phone close to the mouth, relaxed, half-smiling at how ridiculous the situation is.\n\n### DIRECTOR'S NOTES\nLanguage: Brazilian Portuguese with a natural, casual São Paulo accent — the way people actually talk, not a dubbing or announcer voice.\nDelivery: conversational and loose. The irony is in the smile of the voice, never in exaggerated emphasis. Sentences flow into each other like real speech; no dramatic pauses at every full stop. Normal everyday speed.\n{extra}Only speak the transcript below.\n\n#### TRANSCRIPT\n",
+ "chunks": [
+  {
+   "id": "A",
+   "extra": "No laughing and no added sounds: speak only the words of the transcript.\n",
+   "lines": [
+    {
+     "id": "v01",
+     "text": "Ei, dedão no automático."
+    },
+    {
+     "id": "v02",
+     "text": "Essa é a sua interrupção de feed."
+    },
+    {
+     "id": "v03",
+     "text": "Parabéns. Você chegou oficialmente no fim do feed."
+    },
+    {
+     "id": "v04",
+     "text": "O algoritmo tá te dando vídeo de colherzinha,"
+    },
+    {
+     "id": "v05",
+     "text": "e o seu cérebro tá igual criança depois do quinto brigadeiro."
+    },
+    {
+     "id": "v06",
+     "text": "Você não tá descansando."
+    },
+    {
+     "id": "v07",
+     "text": "Você tá maratonando receita que nunca vai fazer"
+    },
+    {
+     "id": "v08",
+     "text": "e metade de briga de desconhecido."
+    },
+    {
+     "id": "v09",
+     "text": "Você tá tomando um banho de dopamina"
+    },
+    {
+     "id": "v10",
+     "text": "e se perguntando por que não consegue ler três páginas sem pegar o celular."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "extra": "No laughing and no added sounds: speak only the words of the transcript.\n",
+   "lines": [
+    {
+     "id": "v11",
+     "text": "Se você ainda tá rolando, não é porque tá bom."
+    },
+    {
+     "id": "v12",
+     "text": "É porque não acaba."
+    },
+    {
+     "id": "v13",
+     "text": "Você não tá rolando o feed."
+    },
+    {
+     "id": "v14",
+     "text": "O feed tá rolando você."
+    },
+    {
+     "id": "v15",
+     "text": "Então é isso que a gente vai fazer agora,"
+    },
+    {
+     "id": "v16",
+     "text": "antes que o seu dedão peça demissão."
+    },
+    {
+     "id": "v17",
+     "text": "Isso se chama Protocolo de Interrupção de Feed."
+    },
+    {
+     "id": "v18",
+     "text": "Primeiro: vira o celular com a tela pra baixo."
+    },
+    {
+     "id": "v19",
+     "text": "É, continua me ouvindo. Mas vira o celular."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "extra": "In this part he guides the listener through a quick exercise: still casual, a little slower, with a short beat after each instruction.\nNo laughing and no added sounds: speak only the words of the transcript.\n",
+   "lines": [
+    {
+     "id": "v20",
+     "text": "Agora olha em volta. Acha cinco coisas que não têm tela."
+    },
+    {
+     "id": "v21",
+     "text": "O carregador não conta."
+    },
+    {
+     "id": "v22",
+     "text": "Agora fala em voz alta: quatro cores, três texturas, dois sons e um cheiro."
+    },
+    {
+     "id": "v23",
+     "text": "Isso se chama orientação. Lembra o seu cérebro que você tá aqui."
+    },
+    {
+     "id": "v24",
+     "text": "Você não mora dentro do feed."
+    },
+    {
+     "id": "v25",
+     "text": "Agora junta as palmas das mãos e aperta com força."
+    },
+    {
+     "id": "v26",
+     "text": "Segura. Aperta mais."
+    },
+    {
+     "id": "v27",
+     "text": "E solta. Dá uma chacoalhadinha."
+    },
+    {
+     "id": "v28",
+     "text": "Pronto. Pode desvirar o celular. Se é que você virou."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "extra": "No laughing and no added sounds: speak only the words of the transcript.\n",
+   "lines": [
+    {
+     "id": "v29",
+     "text": "Como eu sou nerd, vou te contar por que isso funciona."
+    },
+    {
+     "id": "v30",
+     "text": "O feed funciona igual caça-níquel: cada vídeo pode ser o bom."
+    },
+    {
+     "id": "v31",
+     "text": "E ele não acaba."
+    },
+    {
+     "id": "v32",
+     "text": "Livro tem última página. Série tem crédito."
+    },
+    {
+     "id": "v33",
+     "text": "O feed não. Seu cérebro nunca ouve: acabou."
+    },
+    {
+     "id": "v34",
+     "text": "Esse reset faz o que o feed nunca faz: põe um ponto final."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "extra": "No laughing and no added sounds: speak only the words of the transcript.\n",
+   "lines": [
+    {
+     "id": "v35",
+     "text": "Você não foi feito pra ser caçamba de vídeo curto."
+    },
+    {
+     "id": "v36",
+     "text": "Você é gente. E gente tem limite."
+    },
+    {
+     "id": "v37",
+     "text": "E não, não é falta de força de vontade."
+    },
+    {
+     "id": "v38",
+     "text": "Tem engenheiro muito inteligente sendo pago pra você não parar."
+    },
+    {
+     "id": "v39",
+     "text": "O feed não tem fim. A gente tem."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "extra": "No laughing and no added sounds: speak only the words of the transcript.\n",
+   "lines": [
+    {
+     "id": "v40",
+     "text": "O fim tira só o feed infinito. O Direct, os amigos e quem você segue ficam."
+    },
+    {
+     "id": "v41",
+     "text": "Me faz um favor: comenta \"fim\" que a gente te manda o link da fila de espera no Direct."
+    },
+    {
+     "id": "v42",
+     "text": "E começa dois mil e vinte e sete sem feed infinito."
+    },
+    {
+     "id": "v43",
+     "text": "Depois, fecha o app."
+    }
+   ]
+  }
+ ]
+}

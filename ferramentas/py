@@ -1,0 +1,4 @@
+#!/bin/sh
+# O Python da biblioteca (numpy, soundfile, sherpa-onnx…) com os caminhos do kit (LIB, FIM_ASR, o ffmpeg no PATH):
+#   sh <kit>/ferramentas/py <script.py> [args]        ex., dentro de videos/06-cafe:  sh ../../ferramentas/py tools/gemini_voice.py
+KIT=$(cd "$(dirname "$0")/.." && pwd); . "$KIT/ferramentas/caminhos.sh"; exec "$PY" "$@"

@@ -1,0 +1,36 @@
+«O tubo» — fim. (Criativo 04)
+Versão 1 (roteiro aprovado em roteiro-tubo.md: o tiro no tubo redondo que volta + anúncio do app fim., sem palavrões, mixagem sem ruído).
+Vídeo vertical 1080×1920, 60 fps, ≈1min26. Gancho em 3D, animação 2D, trilha e mixagem feitas em código.
+
+Terceiros usados no filme
+-------------------------
+Tipografia
+  Jost — The Jost Project Authors (github.com/indestructible-type), via github.com/google/fonts
+  Montserrat — The Montserrat Project Authors (github.com/JulietaUla/Montserrat), via github.com/google/fonts (legendas do gancho)
+  SIL Open Font License 1.1 (textos completos em fonts/OFL-jost.txt e fonts/OFL-montserrat.txt)
+
+3D
+  three.js (MIT License), renderização do gancho (manequim, tubo de acrílico, bala), com o pós-processamento da biblioteca.
+
+Voz (narração sintetizada)
+  Gemini TTS (Google), modelo gemini-3.8-flash-tts, voz "Charon", gerada pela Gemini API (plano gratuito),
+  sujeita aos Termos de Serviço da Gemini API. Texto e direção de voz em voice/script_gemini.json.
+
+Instrumentos (amostras), todos CC0 1.0 (domínio público)
+  VS Chamber Orchestra: Community Edition (Versilian Studios) — piano vertical, violinos, violas, violoncelos, contrabaixo,
+    trompa, trombone, tuba, tímpanos, bumbo sinfônico
+  Versilian Community Sample Library (Versilian Studios) — gran cassa, harpa, glockenspiel, marimba, vibrafone
+  FreePats project (freepats.zenvoid.org) — kalimba
+
+Efeitos sonoros (relógio, assovio da bala dentro do tubo, raspão, metal da arma, cliques e graves): tons puros (senoides)
+sintetizados em código para este filme. Sem ruído, sopro ou chiado.
+
+Dado citado
+  Sheeran, P. (2002). "Intention–Behavior Relations: A Conceptual and Empirical Review". European Review of Social Psychology 12(1), 1–36.
+  Nas meta-análises revisadas, as pessoas agem conforme a intenção cerca de metade das vezes; o roteiro diz "quase metade" de quem
+  planejava agir nunca agiu. Página da UNC: https://sph.unc.edu/?p=268144
+
+Marca
+  Nome "fim." e símbolo do infinito interrompido: material da marca fim. O símbolo usado aqui é provisório,
+  desenhado em código até a chegada do arquivo oficial; a cor laranja #FF5A1F também é provisória.
+  Ícones de apps: formas genéricas desenhadas em código (nenhum logo real de plataforma).

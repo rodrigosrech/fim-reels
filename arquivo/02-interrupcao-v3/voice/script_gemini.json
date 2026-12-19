@@ -1,0 +1,201 @@
+{
+ "voice": "Charon",
+ "model": "gemini-3.8-flash-tts",
+ "profile": "# AUDIO PROFILE\nA 30-year-old guy from São Paulo, Brazil, sending a WhatsApp voice message to his best friend, who he just caught scrolling the feed at 2 a.m. again.\n\n## THE SCENE\nAt home at night, phone close to the mouth. He loves this friend and is roasting him: half laughing, half exasperated, completely unfiltered.\n\n### DIRECTOR'S NOTES\nLanguage: Brazilian Portuguese with São Paulo slang, the way close friends really talk. Not an announcer, not a narrator, not a podcast host.\nDelivery: spontaneous and a bit messy, like a real voice message recorded in one go. Uneven pace: he rushes through lists, slows down right before a punchline, and drops into a lower aside voice on little asides. The swear words are casual and natural, just part of how he talks, slightly punched for comedy, never aggressive. He may let out a short laugh or a breathy chuckle at his own joke where it feels natural (two or three times at most). Sentences run into each other. Sarcastic, playful, warm underneath.\n{extra}Speak every word of the transcript, in order, without skipping or adding words (short laughs are fine).\n\n#### TRANSCRIPT\n",
+ "chunks": [
+  {
+   "id": "A",
+   "extra": "",
+   "lines": [
+    {
+     "id": "v01",
+     "text": "E aí, seu bostinha."
+    },
+    {
+     "id": "v02",
+     "text": "Essa aqui é a sua interrupção de feed."
+    },
+    {
+     "id": "v03",
+     "text": "Parabéns: você chegou oficialmente no fim da porra do feed."
+    },
+    {
+     "id": "v04",
+     "text": "O algoritmo tá te dando vídeo bosta de colherzinha, com aviãozinho e tudo,"
+    },
+    {
+     "id": "v05",
+     "text": "e o seu cérebro tá igual um pinscher que tomou cinco energéticos, caralho."
+    },
+    {
+     "id": "v06",
+     "text": "Você não tá descansando, não."
+    },
+    {
+     "id": "v07",
+     "text": "Você tá maratonando receita que você nunca vai fazer na vida"
+    },
+    {
+     "id": "v08",
+     "text": "e assistindo briga de desconhecido no pelo, sem camisinha emocional."
+    },
+    {
+     "id": "v09",
+     "text": "Você tá tomando um banho de dopamina"
+    },
+    {
+     "id": "v10",
+     "text": "e ainda se pergunta por que não consegue ler três páginas sem pegar a merda do celular."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "extra": "The first six lines are still the roast. From \"Isso aqui se chama Protocolo\" on, he walks his friend through a quick exercise: still the same casual, unfiltered voice message, a little slower, with a short beat after each instruction, like he is waiting for the friend to actually do it.\n",
+   "lines": [
+    {
+     "id": "v11",
+     "text": "Se você ainda tá rolando, não é porque tá bom, tá?"
+    },
+    {
+     "id": "v12",
+     "text": "É porque não acaba."
+    },
+    {
+     "id": "v13",
+     "text": "Você não tá rolando o feed."
+    },
+    {
+     "id": "v14",
+     "text": "O feed é que tá rolando você."
+    },
+    {
+     "id": "v15",
+     "text": "Então presta atenção no que caralho a gente vai fazer agora,"
+    },
+    {
+     "id": "v16",
+     "text": "antes que o seu dedão peça demissão."
+    },
+    {
+     "id": "v17",
+     "text": "Isso aqui se chama Protocolo de Interrupção de Feed."
+    },
+    {
+     "id": "v18",
+     "text": "Primeiro: vira o celular. Tipo, com a tela pra baixo."
+    },
+    {
+     "id": "v19",
+     "text": "É, continua me ouvindo, mas vira a porra do celular."
+    },
+    {
+     "id": "v20",
+     "text": "Agora olha em volta e acha cinco coisas que não têm tela."
+    },
+    {
+     "id": "v21",
+     "text": "E não, o carregador não conta, espertinho."
+    },
+    {
+     "id": "v22",
+     "text": "Agora fala em voz alta, sério: quatro cores, três texturas, dois sons e um cheiro."
+    },
+    {
+     "id": "v23",
+     "text": "Isso se chama orientação. Lembra o seu cérebro que você tá aqui."
+    },
+    {
+     "id": "v24",
+     "text": "Você não mora dentro do feed, porra."
+    },
+    {
+     "id": "v25",
+     "text": "Agora junta as palmas das mãos e aperta. Mas aperta com força mesmo."
+    },
+    {
+     "id": "v26",
+     "text": "Segura. Segura mais um pouco."
+    },
+    {
+     "id": "v27",
+     "text": "E solta. Dá aquela chacoalhadinha, seu bostinha."
+    },
+    {
+     "id": "v28",
+     "text": "Pronto. Pode desvirar o celular. Se é que você virou, né."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "extra": "He starts as the know-it-all nerd friend explaining, a bit smug and fast. From \"O feed não tem fim. A gente tem.\" on he gets more sincere and warm for a moment (still casual, never a commercial voice); the very last line is a playful, punchy order.\n",
+   "lines": [
+    {
+     "id": "v29",
+     "text": "Como eu sou nerd, vou te explicar por que essa merda funciona."
+    },
+    {
+     "id": "v30",
+     "text": "O feed funciona igualzinho um caça-níquel: cada vídeo pode ser o bom."
+    },
+    {
+     "id": "v31",
+     "text": "E ele não acaba."
+    },
+    {
+     "id": "v32",
+     "text": "Livro tem última página. Série tem crédito."
+    },
+    {
+     "id": "v33",
+     "text": "O feed não. O seu cérebro nunca ouve o tal do \"acabou\"."
+    },
+    {
+     "id": "v34",
+     "text": "Esse reset faz o que o feed nunca faz: põe um ponto final."
+    },
+    {
+     "id": "v34b",
+     "text": "É tipo um control alt del no cérebro."
+    },
+    {
+     "id": "v35",
+     "text": "Você não foi feito pra ser caçamba de vídeo curto, cara."
+    },
+    {
+     "id": "v36",
+     "text": "Você é gente, porra. E gente tem limite."
+    },
+    {
+     "id": "v37",
+     "text": "E não, não é falta de força de vontade."
+    },
+    {
+     "id": "v38",
+     "text": "Tem um monte de engenheiro muito bem pago trabalhando pra você não parar. Sério."
+    },
+    {
+     "id": "v39",
+     "text": "O feed não tem fim. A gente tem."
+    },
+    {
+     "id": "v40",
+     "text": "O fim tira só o feed infinito. O Direct, os amigos, quem você segue: fica tudo."
+    },
+    {
+     "id": "v41",
+     "text": "Me faz um favor: comenta \"fim\" aqui embaixo que a gente te manda o link da fila de espera no Direct."
+    },
+    {
+     "id": "v42",
+     "text": "E começa dois mil e vinte e sete sem essa merda de feed infinito."
+    },
+    {
+     "id": "v43",
+     "text": "Agora fecha a porra do app."
+    }
+   ]
+  }
+ ]
+}

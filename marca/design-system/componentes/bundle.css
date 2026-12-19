@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Inter:wght@400;500;600&display=swap");
+
+/* fim. — classes dos componentes (v7). Cores sempre pelos tokens. */
+.fim-tela{background:var(--fundo);color:var(--offwhite);font-family:var(--font-sans);-webkit-font-smoothing:antialiased}
+.fim-titulo{font-family:var(--font-display);font-size:34px;line-height:1;letter-spacing:-0.02em;font-weight:400}
+.fim-display{font-family:var(--font-display);font-size:40px;line-height:1.02;letter-spacing:-0.02em;font-weight:400}
+.fim-rotulo{font-family:var(--font-sans);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--offwhite)}
+.fim-tnum{font-feature-settings:'tnum'}
+
+/* Botões */
+.fim-botao{font-family:var(--font-sans);font-size:16px;font-weight:600;border:0;border-radius:var(--raio-14);min-height:56px;padding:0 20px;background:var(--offwhite);color:var(--preto);cursor:pointer;width:100%}
+.fim-botao-texto{font-family:var(--font-sans);font-size:14px;font-weight:500;border:0;min-height:44px;padding:0 12px;background:transparent;color:var(--offwhite);cursor:pointer;width:100%}
+.fim-botao-pill{font-family:var(--font-sans);font-size:14px;font-weight:600;border:0;border-radius:var(--raio-pill);min-height:40px;padding:0 18px;background:var(--offwhite);color:var(--preto);cursor:pointer}
+.fim-botao-fechar{width:44px;height:44px;border:0;border-radius:50%;background:var(--preto);box-shadow:var(--contorno-forte);color:var(--pedra);display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.fim-botao:focus-visible,.fim-botao-pill:focus-visible,.fim-botao-texto:focus-visible,.fim-botao-fechar:focus-visible,.fim-chave:focus-visible{outline:2px solid var(--offwhite);outline-offset:3px}
+
+/* Chave */
+.fim-chave{width:50px;height:30px;border-radius:15px;background:transparent;box-shadow:var(--contorno-chave);position:relative;flex:none;border:0;padding:0;cursor:pointer}
+.fim-chave::after{content:"";position:absolute;left:3px;top:3px;width:24px;height:24px;border-radius:50%;background:var(--grafite);transition:left .18s ease}
+.fim-chave[aria-checked="true"]{background:var(--offwhite);box-shadow:none}
+.fim-chave[aria-checked="true"]::after{left:23px;background:var(--preto)}
+
+/* Grupo de lista */
+.fim-grupo{background:var(--superficie);border-radius:var(--raio-16);overflow:hidden}
+.fim-linha{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 16px;border-bottom:1px solid var(--linha)}
+.fim-linha:last-child{border-bottom:0}
+.fim-linha-texto{display:flex;flex-direction:column;gap:2px;min-width:0}
+.fim-linha-titulo{font-size:15px;font-weight:500;color:var(--offwhite)}
+.fim-linha-desc{font-size:13px;line-height:1.45;color:var(--pedra)}
+.fim-linha-erro .fim-linha-titulo{color:var(--alerta)}
+
+/* Linha de app */
+.fim-app{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--linha)}
+.fim-selo{width:44px;height:44px;border-radius:var(--raio-12);background:var(--superficie);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-style:italic;font-size:20px;color:var(--offwhite);flex:none}
+
+/* Cartão de tempo */
+.fim-cartao{background:var(--superficie);color:var(--offwhite);border-radius:var(--raio-20);padding:20px;display:flex;flex-direction:column;gap:14px}
+.fim-progresso{height:6px;border-radius:3px;background:var(--fundo);overflow:hidden}
+.fim-progresso>span{display:block;height:6px;background:var(--offwhite)}
+
+/* Opção de plano */
+.fim-plano{font-family:var(--font-sans);text-align:left;width:100%;border:1px solid var(--grafite);border-radius:var(--raio-16);min-height:64px;padding:14px 16px;background:transparent;color:var(--offwhite);display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+.fim-plano[aria-checked="true"]{border:2px solid var(--offwhite);min-height:72px}
+.fim-plano-marca{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--pedra);display:flex;align-items:center;justify-content:center;flex:none}
+.fim-plano[aria-checked="true"] .fim-plano-marca{background:var(--offwhite);box-shadow:none}
+
+/* Barra de abas */
+.fim-abas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:10px 8px 30px;border-top:1px solid var(--linha);background:var(--fundo)}
+.fim-aba{text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;min-height:44px;color:var(--grafite);font-size:11px;font-weight:500;font-family:var(--font-sans)}
+.fim-aba[aria-current="page"]{color:var(--offwhite);font-weight:600}
+
+/* Indicador de página */
+.fim-paginas{display:flex;gap:6px}
+.fim-paginas>span{width:6px;height:4px;border-radius:var(--raio-2);background:var(--superficie)}
+.fim-paginas>span[aria-current="step"]{width:20px;background:var(--offwhite)}
+
+/* Luz */
+.fim-luz{position:relative;overflow:hidden;background:linear-gradient(180deg,#F2EEE6 0%,#7B776B 42%,#0D0D0B 100%)}
+.fim-folha{position:relative;background:var(--fundo);border-radius:var(--raio-28) var(--raio-28) 0 0}

@@ -1,0 +1,199 @@
+{
+ "voice": "Charon",
+ "model": "gemini-3.8-flash-tts",
+ "profile": "# AUDIO PROFILE\nA 30-year-old guy from São Paulo, Brazil, sending a WhatsApp voice message to his best friend, who he just caught scrolling the feed at 2 a.m. again. He is reading a funny English rant he loved, in his own Portuguese, to his friend.\n\n## THE SCENE\nAt home at night, phone close to the mouth. He loves this friend and is roasting him: half laughing, half exasperated, completely unfiltered.\n\n### DIRECTOR'S NOTES\nLanguage: Brazilian Portuguese with São Paulo slang, the way close friends really talk. Not an announcer, not a narrator, not a podcast host.\nDelivery: spontaneous and a bit messy, like a real voice message recorded in one go. Uneven pace: he rushes through lists, slows down right before a punchline, and drops into a lower aside voice on little asides. The few swear words are casual and natural, just part of how he talks, never aggressive. He may let out a short laugh or a breathy chuckle at his own joke where it feels natural (two or three times at most). Sentences run into each other. Sarcastic, playful, warm underneath.\n{extra}Speak every word of the transcript, in order, without skipping or adding words (short laughs are fine).\n\n#### TRANSCRIPT\n",
+ "chunks": [
+  {
+   "id": "A",
+   "extra": "",
+   "lines": [
+    {
+     "id": "l01",
+     "text": "Eeei, seu bostinha."
+    },
+    {
+     "id": "l02",
+     "text": "Essa é a sua interrupção de feed."
+    },
+    {
+     "id": "l03",
+     "text": "Parabéns, você chegou oficialmente no fim da porra da internet."
+    },
+    {
+     "id": "l04",
+     "text": "Agora o algoritmo tá te dando esgoto emocional de colherzinha,"
+    },
+    {
+     "id": "l05",
+     "text": "e o seu sistema nervoso tá tremendo igual um guaxinim na Ritalina."
+    },
+    {
+     "id": "l06",
+     "text": "Você não tá relaxando."
+    },
+    {
+     "id": "l07",
+     "text": "Você tá engolindo vídeo atrás de vídeo sem nenhum botão de parar."
+    },
+    {
+     "id": "l08",
+     "text": "Você tá tomando um banho de cortisol"
+    },
+    {
+     "id": "l09",
+     "text": "e se perguntando por que o seu peito parece que foi atropelado por um gorila de patins."
+    },
+    {
+     "id": "l10",
+     "text": "Se você ainda tá rolando, não é porque tá procurando alguma coisa."
+    },
+    {
+     "id": "l11",
+     "text": "Você tá se maltratando digitalmente, com acompanhamento de dopamina vencida."
+    },
+    {
+     "id": "l12",
+     "text": "Então olha o que a gente vai fazer agora, antes que o seu cérebro derreta de vez."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "extra": "Here he walks his friend through a quick exercise: the same casual voice message, a little slower, with a short beat after each instruction, like he is waiting for the friend to actually do it.\n",
+   "lines": [
+    {
+     "id": "l13",
+     "text": "Isso se chama Protocolo de Interrupção de Feed."
+    },
+    {
+     "id": "l14",
+     "text": "Primeiro, coloca o celular na mesa. Tipo, com a tela pra baixo."
+    },
+    {
+     "id": "l15",
+     "text": "É, continua me ouvindo, mas coloca a porra do celular na mesa."
+    },
+    {
+     "id": "l16",
+     "text": "Agora eu quero que você olhe em volta. Acha cinco coisas que não estão pegando fogo."
+    },
+    {
+     "id": "l17",
+     "text": "E a sua lista de tarefas não conta."
+    },
+    {
+     "id": "l18",
+     "text": "E agora fala em voz alta: quatro cores, três texturas, dois sons e um cheiro."
+    },
+    {
+     "id": "l19",
+     "text": "Isso se chama orientação. Lembra o seu cérebro que você tá aqui."
+    },
+    {
+     "id": "l20",
+     "text": "Você não tá preso em nenhuma simulação esquisita."
+    },
+    {
+     "id": "l21",
+     "text": "Agora junta as palmas das mãos e aperta com força. Muita força."
+    },
+    {
+     "id": "l22",
+     "text": "Segura. Pode tremer."
+    },
+    {
+     "id": "l23",
+     "text": "Sente essa pressão... e solta."
+    },
+    {
+     "id": "l24",
+     "text": "Dá uma chacoalhadinha, vai."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "extra": "Here he is the know-it-all nerd friend: he says the science words fast and confidently, a bit smug and amused, then gets warm on the last two lines.\n",
+   "lines": [
+    {
+     "id": "l25",
+     "text": "Como eu sou nerd, vou te contar por que isso funciona."
+    },
+    {
+     "id": "l26",
+     "text": "Rolar o feed sequestra a sua amígdala."
+    },
+    {
+     "id": "l27",
+     "text": "Enche o seu corpo de estresse, de cortisol, e dá curto-circuito no seu córtex pré-frontal,"
+    },
+    {
+     "id": "l28",
+     "text": "e é por isso que de repente você esquece como piscar, como comer, ou como ter esperança."
+    },
+    {
+     "id": "l29",
+     "text": "Mas esse reset liga o seu nervo vago, pela interocepção e pela consciência bilateral."
+    },
+    {
+     "id": "l30",
+     "text": "Traduzindo: você acabou de voltar pro seu corpo."
+    },
+    {
+     "id": "l31",
+     "text": "Ele interrompe o ciclo de dopamina que te deixa preso, caçando a próxima dose."
+    },
+    {
+     "id": "l32",
+     "text": "É basicamente uma massagem cardíaca no sistema nervoso."
+    },
+    {
+     "id": "l33",
+     "text": "Você não foi feito pra ser uma caçamba cheia de vídeo curto."
+    },
+    {
+     "id": "l34",
+     "text": "Você é um ser humano, porra. Com limites."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "extra": "Now he tells his friend about the app he and his partners made: still the same voice message to his best friend, honest and a little excited, never a commercial or announcer voice. The last line is said with a smile.\n",
+   "lines": [
+    {
+     "id": "l35",
+     "text": "E olha, eu sei: você vai passar esse vídeo e o próximo já aparece. Sempre aparece."
+    },
+    {
+     "id": "l36",
+     "text": "Mas e se o feed acabasse de verdade?"
+    },
+    {
+     "id": "l37",
+     "text": "E não, eu não vou te mandar apagar o app."
+    },
+    {
+     "id": "l38",
+     "text": "A gente criou o fim: um app que tira os Reels, os Shorts e o \"Para você\" do Instagram, do YouTube, do TikTok e do Facebook."
+    },
+    {
+     "id": "l39",
+     "text": "O Direct, os amigos e quem você segue continuam lá. Só sai o feed infinito."
+    },
+    {
+     "id": "l40",
+     "text": "Comenta \"fim\" aqui embaixo que a gente te manda o link da fila de espera no Direct."
+    },
+    {
+     "id": "l41",
+     "text": "E começa dois mil e vinte e sete sem feed infinito."
+    },
+    {
+     "id": "l42",
+     "text": "O feed não tem fim. A gente tem."
+    }
+   ]
+  }
+ ]
+}
