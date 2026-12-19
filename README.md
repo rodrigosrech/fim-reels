@@ -56,6 +56,11 @@ recebeu um feedback novo que vale para todos os vídeos? Peça ao Claude "anota 
 | `setup/` | instalação e configuração |
 
 ## Créditos e licenças
-A animação, a trilha e a mixagem usam a biblioteca **Lemo-Opuscar** (github.com/lemomo-ai/lemo-opuscar, código MIT), instalada à parte
-pelo `setup/instalar.sh`; os vídeos são do fim. e não levam crédito da biblioteca. Fontes Newsreader, Inter e Montserrat (SIL OFL 1.1),
-instrumentos VSCO 2 CE, VCSL e FreePats (CC0), voz Gemini TTS (Google). Cada vídeo tem o seu `CREDITS`.
+- A animação, a trilha e a mixagem usam a biblioteca **Lemo-Opuscar** by Lemomo (LemoLab), github.com/lemomo-ai/lemo-opuscar,
+  instalada à parte pelo `setup/instalar.sh` (os guias dela não fazem parte deste repositório). Parte do código dos vídeos é adaptada do
+  código dela, sob a licença MIT: o motor dos bonecos (`rig.js`, adaptado do estilo Stick-figure Explainer) e o uso do sampler e dos
+  efeitos. Aviso de copyright e licença: [`LICENSES/MIT-Lemo-Opuscar.txt`](LICENSES/MIT-Lemo-Opuscar.txt).
+- Os vídeos são do fim. e não levam crédito da biblioteca.
+- Fontes Newsreader, Inter, Montserrat e Jost: SIL Open Font License 1.1 (o texto da licença fica ao lado de cada fonte).
+- Instrumentos VSCO 2 CE, VCSL e FreePats (CC0), baixados pelo `setup/instalar.sh`. Voz: Gemini TTS (Google).
+- Cada vídeo tem o seu `CREDITS`.
