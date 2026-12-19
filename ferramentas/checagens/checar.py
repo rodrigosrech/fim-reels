@@ -37,18 +37,19 @@ def rec():
     return _rec
 
 
-def ouvir(x, sr):
+def ouvir(x, sr, meio=(.35, .65)):
     import soxr
     x = np.asarray(x, np.float64)
     if x.ndim > 1: x = x.mean(1)
     x = soxr.resample(x, sr, 16000).astype(np.float32)
-    return _ouvir16(x)
+    return _ouvir16(x, meio)
 
 
-def _ouvir16(x):
-    # o Whisper corta o texto depois de ~6 tokens por segundo: fala longa é ouvida em pedaços, cortados na pausa mais funda do meio
-    if len(x) > 3.5 * 16000:
-        a, b = int(len(x) * .35), int(len(x) * .65); w = 800
+def _ouvir16(x, meio=(.35, .65)):
+    # o Whisper corta o texto depois de ~6 tokens por segundo: fala longa é ouvida em pedaços, cortados na pausa mais funda
+    # da faixa `meio` do trecho
+    if len(x) > 4.5 * 16000:
+        a, b = int(len(x) * meio[0]), int(len(x) * meio[1]); w = 800
         e = [np.sqrt(np.mean(x[i:i + w] ** 2)) for i in range(a, b - w, 160)]
         c = a + int(np.argmin(e)) * 160 + w // 2
         return (_ouvir16(x[:c]) + ' ' + _ouvir16(x[c:])).strip()
@@ -68,6 +69,17 @@ def palavras(s):
 # uma fala sem o seu final ou sem uma oração dá 0,70–0,86. Abaixo de LIMIAR, reprova.
 LIMIAR = .88
 def parecido(a, b): return difflib.SequenceMatcher(None, ' '.join(palavras(a)), ' '.join(palavras(b))).ratio()
+
+
+def nota(txt, x, sr):
+    """o que o reconhecedor ouviu e a semelhança com o texto. Abaixo do LIMIAR, ouve de novo com o trecho partido em outros pontos:
+    com música por baixo, o Whisper às vezes inventa uma frase num pedaço curto; a música que encobre a fala de verdade reprova em todos"""
+    best = None
+    for meio in ((.35, .65), (.15, .4), (.6, .85)):
+        h = ouvir(x, sr, meio); r = parecido(txt, h)
+        if best is None or r > best[0]: best = (r, h)
+        if r >= LIMIAR or len(x) <= 4.5 * sr: break
+    return best
 
 
 def roteiro(V):
@@ -94,7 +106,7 @@ def voz(V):
         if (db > max(ref + 8, -7)).any(): falha(f'{lid}: estalo (um trecho de 10 ms muito mais alto que a fala)')
         fala = np.nonzero(db > ref - 40)[0]                               # do primeiro ao último trecho com voz
         if len(fala) and (db[fala[0]:fala[-1]] < -120).any(): falha(f'{lid}: silêncio digital no meio da fala (corte ruim)')
-        h = ouvir(x, sr); r = parecido(txt, h)
+        r, h = nota(txt, x, sr)
         print(f'  {"OK " if r >= LIMIAR else "BAIXO"} {lid} {r:.2f}  {h}')
         if r < LIMIAR: falha(f'{lid}: o reconhecimento ouviu outra coisa ({r:.2f}). Ouça; se a fala estiver certa e for só o reconhecedor, anote no relatório')
 
@@ -121,7 +133,7 @@ def mix(V):
     print('== mix: cada fala reconhecida dentro da mixagem (out/mix.wav)')
     m, sr = sf.read(os.path.join(V, 'out', 'mix.wav')); TXT = dict(roteiro(V))
     for e in [e for e in E if e['type'] == 'vo']:
-        h = ouvir(m[int((e['t'] - .08) * sr):int((e['t'] + e['d'] + .08) * sr)], sr); r = parecido(TXT[e['id']], h)
+        r, h = nota(TXT[e['id']], m[int((e['t'] - .08) * sr):int((e['t'] + e['d'] + .08) * sr)], sr)
         print(f'  {"OK " if r >= LIMIAR else "BAIXO"} {e["id"]} {r:.2f}  {h}')
         if r < LIMIAR: falha(f'{e["id"]}: na mixagem a fala ficou difícil de reconhecer ({r:.2f}): baixe a música sob essa palavra')
 
@@ -151,7 +163,7 @@ def final(V):
     print('  sincronia: cada fala ouvida no lugar dela no MP4')
     low = 0
     for e in [e for e in E if e['type'] == 'vo']:
-        h = ouvir(x[int((e['t'] - .05) * 48000):int((e['t'] + e['d'] + .05) * 48000)], 48000); r = parecido(TXT[e['id']], h); low += r < LIMIAR
+        r, h = nota(TXT[e['id']], x[int((e['t'] - .05) * 48000):int((e['t'] + e['d'] + .05) * 48000)], 48000); low += r < LIMIAR
         print(f'    {"OK " if r >= LIMIAR else "BAIXO"} {e["id"]} {e["t"]:6.2f}s {r:.2f}  {h}')
     if low > 2: falha(f'{low} falas com reconhecimento baixo no MP4 final (uma ou duas podem ser só o reconhecedor: ouça)')
     # ruído/chiado (som de rádio fora de estação): quadros com espectro achatado quando há som
