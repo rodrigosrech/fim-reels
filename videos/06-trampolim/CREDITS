@@ -1,0 +1,40 @@
+«Trampolim» — fim. (Criativo 06)
+Roteiro aprovado em roteiros/06-trampolim.md: o Reels da bala na cama elástica indestrutível, traduzido frase por frase, com a chamada
+do app fim. no lugar do anúncio do outro app; sem palavrões; mixagem sem ruído. Design system oficial do fim. (v7).
+Vídeo vertical 1080×1920, 60 fps, ≈52 s. Gancho em 3D, animação 2D, trilha e mixagem feitas em código.
+
+Terceiros usados no filme
+-------------------------
+Tipografia
+  Newsreader — The Newsreader Project Authors (Production Type, github.com/productiontype/Newsreader): títulos e frases
+  Inter — The Inter Project Authors (Rasmus Andersson, github.com/rsms/inter): interface, rótulos e legendas
+    (arquivos .woff2 do design system do fim.; licenças de github.com/google/fonts)
+  Montserrat — The Montserrat Project Authors (github.com/JulietaUla/Montserrat), via github.com/google/fonts (legendas do gancho)
+  SIL Open Font License 1.1 (textos completos em fonts/)
+
+3D
+  three.js (MIT License), renderização do gancho (manequim de teste, arma, cama elástica com molas, bala), com o pós-processamento da biblioteca.
+
+Voz (narração sintetizada)
+  Gemini TTS (Google), modelo gemini-3.8-flash-tts, voz "Charon", gerada pela Gemini API (plano gratuito),
+  sujeita aos Termos de Serviço da Gemini API. Texto e marcação de tom em voice/script_gemini.json.
+
+Instrumentos (amostras), todos CC0 1.0 (domínio público)
+  VS Chamber Orchestra: Community Edition (Versilian Studios) — piano vertical, violino, violinos, violas, violoncelos, contrabaixo,
+    trompa, trombone, tuba (também em staccato), tímpanos, bumbo sinfônico
+  Versilian Community Sample Library (Versilian Studios) — gran cassa, harpa, glockenspiel, marimba, vibrafone
+  FreePats project (freepats.zenvoid.org) — kalimba
+
+Efeitos sonoros (o tiro, a lona afundando e estalando, a bala voltando, o celular virando, cliques e graves): tons puros (senoides)
+sintetizados em código para este filme, junto com tambores e metais amostrados. Sem ruído, sopro ou chiado.
+
+Física citada ("se você empurrar uma cama elástica pra baixo com força suficiente… a força que ela faz de volta")
+  Frase do roteiro original. Ideia física por trás: uma lona elástica esticada faz uma força de volta que cresce com o quanto ela é
+  afundada (lei de Hooke). Nenhum número citado.
+
+Marca
+  fim. — design system v7 (ajuste de 25/11, Cauã): cores, tipografia, grão, regras de logo e de movimento.
+  Wordmark "fim." e símbolo do infinito com ruptura: arquivos oficiais (brand/wordmark-offwhite.svg, brand/simbolo-offwhite.svg),
+  desenhados no filme a partir dos próprios traços dos arquivos (tools/brand.py → src/brand.js). Símbolo e wordmark nunca lado a lado:
+  o símbolo aparece sozinho no fim do feed e no movimento-assinatura; o vídeo assina só com a wordmark.
+  Apps: selos com as siglas em Newsreader itálico ("Ig", "Yt", "Tt", "Fb"), como no design system; nenhum logo real de plataforma.
