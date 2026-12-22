@@ -32,8 +32,10 @@ Depois da aprovação: crie o branch `video/NN-nome`, commit do roteiro, push.
 
 ## 3. Projeto e voz
 1. `sh ferramentas/novo-video.sh NN-nome nome` → `videos/NN-nome/` (cópia do modelo sem voz, sem roteiro, MP4 `fim-nome.mp4`).
-2. `voice/script_gemini.json`: os `chunks` com o texto aprovado, exatamente (trechos de 3 a 7 falas, o trecho do fim. separado),
-   o `extra` de cada trecho, e no `profile` só a frase da cena e as palavras com peso (`metodo/voz.md`). Não troque voz, modelo, perfil.
+2. `voice/script_gemini.json`: os `chunks` com o texto aprovado, exatamente (trechos de 3 a 7 falas, o trecho do fim. separado).
+   O tom vai numa marcação curta entre colchetes (`tag`): o padrão `[fast, intense, direct]` vale para todos, e o trecho do fim. leva
+   `"tag": "[fast, warm, clear]"` (`metodo/voz.md`). Desde 12/2026 o Gemini lê em voz alta qualquer direção escrita em frases (o `profile`),
+   então não escreva direção fora da `tag`. Não troque voz nem modelo.
 3. Em `videos/NN-nome/` (`sh ../../ferramentas/py` é o Python da biblioteca com os caminhos do kit):
    `sh ../../ferramentas/py tools/gemini_voice.py`, `sh ../../ferramentas/py tools/align_cuts.py`, de novo
    `sh ../../ferramentas/py tools/gemini_voice.py`, e `sh ../../ferramentas/py ../../ferramentas/checagens/checar.py . voz`.

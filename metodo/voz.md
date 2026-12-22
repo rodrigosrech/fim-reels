@@ -7,14 +7,17 @@ Os sócios ouviram várias vozes (inclusive gratuitas e offline) e escolheram es
 ## Onde a voz é definida
 `voice/script_gemini.json` de cada vídeo:
 - `model` e `voice`: `gemini-3.8-flash-tts` e `Charon`. Não mexa.
-- `profile`: o perfil de áudio (quem fala, a cena, as notas de direção). **É a identidade da voz: copie do modelo sem mudar**,
-  exceto a frase da cena (`## THE SCENE`), que descreve o vídeo do momento, e a lista de palavras com peso em `Delivery`.
-  `{extra}` é onde entra a direção de cada trecho.
+- `tag`: o tom, numa marcação curta entre colchetes que vai antes do texto: **`[fast, intense, direct]`** (o padrão, para todo o vídeo).
+  O trecho do fim. leva a sua: `"tag": "[fast, warm, clear]"` (o modelo guarda essa em `tag_fim`). Não invente outras marcações sem testar.
+- **Mudança de 22/12/2026:** o Gemini passou a **ler em voz alta** qualquer direção escrita em frases. Ele lia o perfil inteiro antes do
+  texto, traduzido, e o take saía com 80–100 s. Foram testados o perfil do Desliga sem mudar, uma direção em um parágrafo, uma direção de uma
+  linha ("Say this fast…:") e a instrução de sistema (a API recusa neste modelo). Só a marcação entre colchetes funciona: o Gemini não a
+  lê e fala no ritmo dos vídeos aprovados (≈15 letras/s no take). Sem marcação nenhuma ele lê só o texto, porém mais devagar e neutro.
+- `profile`: o perfil de áudio antigo (quem fala, a cena, as notas de direção). Fica no arquivo como referência da identidade da voz,
+  mas **não é mais enviado** quando existe `tag`. Não escreva direção em frases no `extra` dos trechos: ela não é usada.
 - `chunks`: o roteiro em trechos de 3 a 7 falas (A, B, C, D…). Cada trecho vira **um take** do Gemini, para as falas soarem como
   uma fala corrida, com o mesmo tom. Cada fala tem `id` (`l01`, `l02`…) e `text`, exatamente o texto aprovado.
-  O `extra` de cada trecho diz, em inglês, como ele soa ("playful", "two sharp knocks", "short and final").
-  O trecho do fim. (o app e o CTA) é sempre um trecho próprio, um pouco mais caloroso e claro, e diz que "fim" e "FIM" são a palavra
-  portuguesa *fim*.
+  O trecho do fim. (o app e o CTA) é sempre um trecho próprio, com a `tag` mais calorosa e clara.
 
 ## Gerar e cortar
 Do diretório do vídeo (o `build.sh` faz o passo 1 sozinho quando faltam as falas). `sh ../../ferramentas/py` é o Python da biblioteca
@@ -32,6 +35,10 @@ O `timeline.py` encaixa as falas com 0,1–0,25 s entre elas; só um ou dois mom
 
 ## Quando um take sai ruim
 O Gemini às vezes pula uma palavra, repete, troca uma palavra, cria um sotaque estranho ou acaba com um ruído.
+- **Take muito mais longo que o texto** (por exemplo 100 s para 20 s de fala): ele leu a direção. Confira se o trecho tem `tag` e se nada de
+  direção em frases foi para o texto; refaça com `--force`.
+- **Fala emendada:** o reconhecedor pode ouvir "deixes" num "deixa isso" dito rápido. Se dois takes dão o mesmo, é a pronúncia: anote no
+  relatório e peça para os sócios ouvirem.
 - O `checar.py voz` reprova a fala (semelhança < 0,88). Leia o que o reconhecedor ouviu: se faltou ou sobrou palavra, refaça o take
   (`--force <trecho>`). Se só o reconhecedor errou (nome próprio, "FIM", "Reels"), anote no relatório.
 - Uma fala ruim num take bom: peça outro take com outro nome (por exemplo `B1`) e use só aquela fala com `"alt"` no `cuts.json`:

@@ -1,6 +1,8 @@
 {
- "voice": "Charon",
  "model": "gemini-3.8-flash-tts",
+ "voice": "Charon",
+ "tag": "[fast, intense, direct]",
+ "tag_fim": "[fast, warm, clear]",
  "profile": "# AUDIO PROFILE\nA man in his thirties from São Paulo, Brazil, talking straight to the camera late at night, close to the microphone, like a friend who ran out of patience with you.\n\n## THE SCENE\nA viral late-night video. He talks to the one person still scrolling in bed who knows they should be asleep. Direct, a little impatient, half-joking, never aggressive, never an announcer.\n\n### DIRECTOR'S NOTES\nLanguage: natural, everyday Brazilian Portuguese from São Paulo, informal (tá, pra, né), the rhythm of someone talking off the cuff.\nPace: FAST. He talks quickly and with energy, like a social-media video sped up: words tight together, only short breaths between sentences, no long pauses, but every word still clear.\nDelivery: punchy and conversational, a little weight on salvar, se liga, favor, desliga, errando.\n{extra}Speak every word of the transcript, in order, without skipping or adding words.\n\n#### TRANSCRIPT\n",
  "chunks": [
   {

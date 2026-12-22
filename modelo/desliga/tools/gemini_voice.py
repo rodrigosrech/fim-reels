@@ -98,7 +98,9 @@ for ch in S['chunks']:
             if l is not ch['lines'][0]: gaps[l['id']] = .55
         print('provisional', ch['id']); continue
     if not os.path.exists(raw) or ch['id'] in FORCE:
-        prompt = S['profile'].replace('{extra}', ch.get('extra', '')) + '\n'.join(texts)
+        if ch.get('tag') or S.get('tag'):     # since 12/2026 the model reads any prose direction aloud: the tone goes in a short [tag] before the text
+            prompt = (ch.get('tag') or S['tag']) + ' ' + '\n'.join(texts)
+        else: prompt = S['profile'].replace('{extra}', ch.get('extra', '')) + '\n'.join(texts)
         pcm, rate = synth(prompt, ch.get('voice', S['voice']), S['model']); write_wav(raw, pcm, rate)
         print('take', ch['id'], round(len(pcm) / 2 / rate, 2), 's')
         cp = os.path.join(RAW, 'cuts.json')                                       # a new take: its old cut points no longer apply
