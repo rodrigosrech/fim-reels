@@ -1,4 +1,4 @@
-# Criativo 06 — "Trampolim" (roteiro para aprovação)
+# Criativo 06 — "Trampolim" (roteiro aprovado em 22/12/2026: "Aprovar e produzir")
 
 Base: o Reels enviado em 22/12/2026 ("If you fire a bullet at an indestructible trampoline…"), traduzido frase por frase, na ordem.
 Sem palavrões (o original não tem).

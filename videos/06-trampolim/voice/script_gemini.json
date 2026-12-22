@@ -1,0 +1,73 @@
+{
+ "voice": "Charon",
+ "model": "gemini-3.8-flash-tts",
+ "profile": "# AUDIO PROFILE\nA man in his thirties from São Paulo, Brazil, talking straight to the camera, close to the microphone, like a friend who ran out of patience with you.\n\n## THE SCENE\nA viral motivational video. He talks to the one person who promised every year that this would be their year and is still stuck, scrolling. Direct, intense, a little provoking, never shouting, never an announcer.\n\n### DIRECTOR'S NOTES\nLanguage: natural, everyday Brazilian Portuguese from São Paulo, informal (tá, pra, né), the rhythm of someone talking off the cuff.\nPace: FAST. He talks quickly and with energy, like a social-media video sped up: words tight together, only short breaths between sentences, no long pauses, but every word still clear.\nDelivery: punchy and conversational, with weight on voltar, você, o seu ano, enrolando, hoje, volta por cima.\n{extra}Speak every word of the transcript, in order, without skipping or adding words.\n\n#### TRANSCRIPT\n",
+ "chunks": [
+  {
+   "id": "A",
+   "extra": "This is the opening of the video. It starts like a curious science fact, intriguing (\"Se você atirar numa cama elástica indestrutível...\"). Then \"Mas o que precisa voltar é você\" lands hard, with real weight on \"você\": it is the turn of the video. Then the reality check, faster, a list that piles up (\"desde aquele corpo..., desde a casa..., desde os pais...\"), and a dry, disappointed \"E mesmo assim, você continua enrolando.\"\n",
+   "lines": [
+    {
+     "id": "l01",
+     "text": "Se você atirar numa cama elástica indestrutível, você pode achar que a bala vai voltar."
+    },
+    {
+     "id": "l02",
+     "text": "Mas o que precisa voltar é você."
+    },
+    {
+     "id": "l03",
+     "text": "Todo ano você dizia que esse ia ser o seu ano."
+    },
+    {
+     "id": "l04",
+     "text": "E já se passaram anos desde aquele corpo que você sempre quis, desde a casa que você queria comprar, desde os pais que você queria deixar orgulhosos, ou da volta por cima nos estudos que você precisava."
+    },
+    {
+     "id": "l05",
+     "text": "E mesmo assim, você continua enrolando."
+    }
+   ],
+   "tag": "[fast, intense, direct]"
+  },
+  {
+   "id": "B",
+   "extra": "Here he explains, quickly and clearly, an app his team made, still direct and a little warmer. \"fim\" is said as the Portuguese word fim; FIM in the last line is that same word, said clearly.\n",
+   "lines": [
+    {
+     "id": "l06",
+     "text": "Por isso a gente criou o fim: um aplicativo que tira os Reels, os Shorts e o \"Para você\" do Instagram, do YouTube, do TikTok e do Facebook."
+    },
+    {
+     "id": "l07",
+     "text": "O Direct, os amigos e quem você segue continuam lá. Só sai o feed infinito."
+    },
+    {
+     "id": "l08",
+     "text": "Comenta FIM aqui embaixo, que a gente te manda o link da fila de espera no Direct."
+    }
+   ],
+   "tag": "[fast, warm, clear]"
+  },
+  {
+   "id": "C",
+   "extra": "\"Mas não deixa isso continuar\" is firm. \"A sua vida é exatamente do jeito que você decidir hoje\" is a little slower, every word counts, weight on \"hoje\". The physics line builds: it starts explaining, gets heavier on \"do jeito que a vida te puxou pra baixo\", and releases on \"essa é a sua volta por cima\", strong and final.\n",
+   "lines": [
+    {
+     "id": "l09",
+     "text": "Mas não deixa isso continuar."
+    },
+    {
+     "id": "l10",
+     "text": "A sua vida é exatamente do jeito que você decidir hoje."
+    },
+    {
+     "id": "l11",
+     "text": "A física diz: se você empurrar uma cama elástica pra baixo com força suficiente, do jeito que a vida te puxou pra baixo, a força que ela faz de volta, essa é a sua volta por cima."
+    }
+   ],
+   "tag": "[fast, intense, direct]"
+  }
+ ],
+ "tag": "[fast, intense, direct]"
+}
