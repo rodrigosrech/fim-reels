@@ -52,44 +52,72 @@ l23 Comenta FIM aqui embaixo, que a gente te manda o link da fila de espera no D
   sem mudar uma palavra.
 - **Quem fala:** o Charon, em primeira pessoa, com direção de conversa de podcast. Não usamos o áudio, a imagem nem o nome de quem
   fala no corte original.
-- O que ele diz sobre filhos e sobre os apps de namoro é a opinião dele, dita em primeira pessoa, como no corte. Não entra número
-  nem dado na tela que ele não tenha falado.
+- O que ele diz sobre filhos e sobre os apps de namoro é a opinião dele, dita em primeira pessoa, como no corte. O texto falado não
+  muda; as notícias e os números da tela entram como prova, cada um com a sua fonte (ver "Fontes").
 
-## Imagem (todo em 3D, no estilo aprovado do C07)
-- **A base é um corte de podcast:**
-  - o boneco do C07 num estúdio de podcast genérico, com microfone, fone e luz quente;
-  - do outro lado da mesa, o entrevistador, visto de costas;
-  - câmera na mão, o título fixo em cima (legenda nativa de Reels, Montserrat, caixa alta) e a fala no meio, palavra por palavra.
-  - Nada de marca de podcast real.
-- **Cada frase sai do estúdio para uma imagem, e volta pro microfone nas frases-soco** ("Zero. Ninguém.", "a minha resposta é
-  tecnologia", "otimizam pra você continuar voltando pro app"). Um corte a cada 2–3 s.
-- **Reuso do C07:** o mesmo boneco, as mesmas etiquetas de número, a mesma paleta ("nem 8 nem 80").
-- **Um fio do começo ao fim:** a caixa de experimento com o rato aparece em l03. Em l13, a alavanca do rato vira o botão de deslizar
-  do app de namoro.
-- **Cenas:**
-  - **l01–l02.** Estúdio. Corte para uma fila de amigos-boneco, cada um com a etiqueta **0**; volta no "Ninguém".
-  - **l03.** A caixa de experimento: luz fria, um rato sozinho, uma alavanca. Sem violência.
-  - **l04.** Um gráfico subindo (Ganho) e um prato cheio; no "ninguém tá tendo filho", um berço vazio.
-  - **l05.** Um globo girando, com os pontinhos de luz apagando no Ocidente e no Oriente.
-  - **l06–l07.** Uma balada em 3D: luz colorida, pista cheia, todo mundo parado.
-  - **l08–l09.** Cada um com o celular pro alto; bolinhas vermelhas de REC em volta do boneco; ele chega numa menina-boneco e trava,
-    e o contador de visualizações sobe.
-  - **l10.** A torre de câmeras de celular no meio, os bonecos em volta, cada um na sua cela de luz.
-  - **l11.** Estúdio. As quatro palavras batem uma por vez: TECNOLOGIA, REDE SOCIAL, IA, ALGORITMO.
-  - **l12–l13.** Perfis de app de namoro passando sem fim (genéricos, sem rosto). O "match" chega perto e é puxado de volta. A
-    alavanca do rato vira o botão de deslizar.
-  - **l14.** Corações com etiqueta de preço numa esteira, entrando num prédio sem nome; um contrato com "consentimento" sem marcar.
-  - **l15–l16.** Um velho oeste: deserto, poeira, notificações rolando como feno.
-  - **l17.** Estúdio; a câmera recua devagar.
-  - **l18.** Quatro balões sobem: DEMOCRACIA, LIBERDADE, FELICIDADE, CRESCIMENTO.
-  - **l19.** Os balões murcham e caem.
-  - **l20.** O boneco olha pra câmera; o celular dele na mesa trinca.
-  - **l21–l23, o fim.** Pela trinca, a câmera entra no celular: as telas do app do C07 (Reels, Shorts e Para você riscados saem;
-    ficam o Direct, os amigos e quem você segue), o comentário "FIM" sendo digitado e enviado, e a wordmark no Carvão.
-- **Trilha:** tensa e emocional, 110–126 bpm, sem ruído. Grave e menor durante a fala dele; a balada com o pulso abafado; silêncio
-  curto quando os balões murcham; a virada para o maior quando entra o fim.
-- **Render:** 24 fps e menos supersampling (combinado em 26/12), para o 3D renderizar em ~1h.
+## Imagem: documentário (pedido dos sócios em 26/12)
+A linguagem de um minidocumentário: **filme de arquivo de verdade** (anos 1940–60, em domínio público), **notícias e dados reais com a
+fonte na tela**, e **reconstituições** com o boneco do C07 só para o que não existe em filmagem. A voz dele é a narração.
+
+- **Quadro vertical:** o título fixo em cima (legenda nativa de Reels, como nos cortes); no meio, a imagem; embaixo, a fala palavra
+  por palavra. O filme de arquivo fica no formato dele (4:3), com borda de película, sobre o Carvão.
+- **Acabamento:** Carvão, grão de filme, manchetes em Newsreader com veículo e data em Inter; a câmera empurrando devagar sobre o
+  arquivo; corte no tempo da música; Perda e Ganho só nos números.
+- **Hoje × antes:** o arquivo mostra como era (gente dançando, namoro com regras, família na mesa, a promessa do futuro); a
+  reconstituição em 3D mostra hoje (os bonecos parados, de celular pro alto). Sem filmagem de gente real de hoje: assim ninguém
+  identificável aparece num anúncio.
+- **Nada inventado:** manchete só se existir, com veículo e data; número só com fonte (lista em "Fontes" abaixo). Nenhuma imagem
+  gerada por IA no lugar de filmagem.
+
+| Falas | Imagem |
+|---|---|
+| l01 | Reconstituição: o boneco (o entrevistado) no microfone; corte para uma fila de amigos-boneco, cada um com a etiqueta **0** |
+| l02 | Arquivo: *[Babies on Parade]* (1950), bebês enfileirados, que vão sumindo |
+| l03 | Reconstituição: a caixa de experimento, luz fria, um rato sozinho e uma alavanca |
+| l04 | Arquivo: *Design for Dreaming* (1956), a cozinha e o mercado "do futuro" cheios de comida; no "ninguém tá tendo filho", a manchete: **"Número de nascimentos cai 5,8% em 2024; sexto recuo consecutivo"** (IBGE, Registro Civil 2024, divulgado em 10/12/2025) |
+| l05 | Dados no mapa: o mundo foi de **3,31 filhos por mulher em 1990 para 2,25** (ONU, 2024); a **Coreia do Sul, 0,72** em 2023, a menor do mundo (Statistics Korea) |
+| l06–l07 | Arquivo: *Junior Prom* (1946) e *The Prom: It's a Pleasure!* (1961), a pista lotada, todo mundo dançando. Corte seco para a reconstituição: a balada de hoje, todo mundo parado |
+| l08–l09 | Reconstituição: os celulares sobem, bolinhas vermelhas de REC; o boneco chega numa menina e trava, o contador de visualizações sobe. O dado: **49% da geração Z se seguram na pista de dança** por medo de ser filmados (pesquisa LifeStance Health/Dynata, EUA, jul/2026) |
+| l10 | Reconstituição: a torre de câmeras de celular no meio, os bonecos em volta |
+| l11 | Reconstituição: o entrevistado; as quatro palavras batem, uma por vez: TECNOLOGIA, REDE SOCIAL, IA, ALGORITMO |
+| l12 | Arquivo: *Dating: Do's and Don'ts* (1949), o rapaz ligando pra moça, nervoso, no telefone de parede |
+| l13 | Reconstituição: perfis de app de namoro passando sem fim (genéricos, sem rosto); a alavanca do rato vira o botão de deslizar. A manchete: **"Tinder é processado sob acusação de viciar os usuários"** (Olhar Digital, 15/02/2024: ação coletiva nos EUA contra a dona do Tinder e do Hinge; a empresa chamou a ação de "ridícula") |
+| l14 | Arquivo: o cartão de título do filme de 1949, "Dating: Do's and Don'ts", as regras de namoro de antigamente, recebe um carimbo de VENDIDO |
+| l15–l16 | Arquivo: *The Great Train Robbery* (1903), o assalto ao trem: o velho oeste de verdade |
+| l17 | Arquivo: *A Date With Your Family* (1950), a família inteira na mesa. Corte para a reconstituição: a mesa de hoje, cada um no seu celular |
+| l18 | Arquivo: *Design for Dreaming* (1956) e *Once Upon a Honeymoon* (1956, o telefone do futuro); as quatro palavras entram: DEMOCRACIA, LIBERDADE, FELICIDADE, CRESCIMENTO |
+| l19 | A película queima e para. Um segundo de silêncio |
+| l20 | Reconstituição: o entrevistado olha pra câmera; a tela do celular na mesa trinca |
+| l21–l23 | O fim. no design system: Reels, Shorts e Para você riscados saem; ficam o Direct, os amigos e quem você segue; o comentário "FIM" digitado e enviado; a wordmark |
+
+- **Trilha:** de documentário, tensa: cordas graves, piano em ostinato, tímpanos (sem ruído). Um acento em cada manchete e em cada
+  número; a balada de antes com o swing do arquivo, a de hoje com o pulso abafado; silêncio em "E cadê isso?"; a virada para o maior
+  quando entra o fim.
+- **Render:** o arquivo e os gráficos são 2D (rápidos); só as reconstituições são 3D, a 24 fps e com menos supersampling.
+
+## Fontes (o que aparece na tela)
+- **Nascimentos no Brasil:** IBGE, Estatísticas do Registro Civil 2024, divulgadas em 10/12/2025. Queda de 5,8%, sexto recuo seguido.
+  Manchete como saiu na Agência Brasil:
+  https://agenciabrasil.ebc.com.br/geral/noticia/2025-12/numero-de-nascimentos-cai-58-em-2024-sexto-recuo-consecutivo
+- **Fecundidade no mundo:** ONU, World Population Prospects 2024: 2,25 filhos por mulher, contra 3,31 em 1990.
+  https://www.un.org/development/desa/pd/node/4354
+- **Coreia do Sul:** 0,72 filho por mulher em 2023, a menor do mundo (Statistics Korea, 28/02/2024).
+  https://www.nbcnews.com/news/world/south-korea-japan-record-low-fertility-2023-rcna140849
+- **Medo de ser filmado na pista:** LifeStance Health, pesquisa feita pela Dynata em julho de 2026 com 1.000 adultos nos EUA: 49% da
+  geração Z se seguram na pista de dança (30% dos adultos em geral). Noticiado pela DJ Mag em 20/10/2026.
+  https://lifestance.com/insight/fear-of-going-viral-social-media-anxiety-survey/
+  https://djmag.com/news/almost-50-of-gen-z-avoid-dancing-public-out-of-fear-of-going-viral-social-media-study-says
+- **Processo contra os apps de namoro:** ação coletiva aberta em 14/02/2024 na Justiça Federal da Califórnia contra a Match Group
+  (Tinder, Hinge), por recursos que viciariam os usuários; a empresa disse que a ação "não tem mérito".
+  https://olhardigital.com.br/2024/02/15/pro/tinder-e-processado-sob-acusacao-de-viciar-os-usuarios-entenda/
+  https://www.npr.org/2024/02/14/1231513991/tinder-hinge-match-group-lawsuit
+- **Filmes de arquivo** (Internet Archive, coleção Prelinger, marcados como domínio público): *Dating: Do's and Don'ts* (1949),
+  *Are You Popular?* (1947), *What to Do on a Date* (1950), *Junior Prom* (1946), *The Prom: It's a Pleasure!* (1961),
+  *A Date With Your Family* (1950), *Design for Dreaming* (1956), *Once Upon a Honeymoon* (1956), *[Babies on Parade]* (1950);
+  *The Great Train Robbery* (1903, domínio público).
+- As manchetes foram achadas pela busca; daqui não deu para abrir as páginas. Vale clicar nos links antes de publicar.
 
 ## Pendências para os sócios
 - Aprovar a tradução e o texto na tela.
 - "Maltratar um mamífero" (l03) fica? É forte, mas é a frase que prende.
+- Conferir as manchetes pelos links (acima) antes de publicar.
