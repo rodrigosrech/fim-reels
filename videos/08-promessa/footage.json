@@ -1,0 +1,22 @@
+[
+ {"id": "babies",      "src": "Babieson1950_edit.mp4",     "ss": 37.05,  "dur": 2.0, "film": "Babies on Parade", "year": "anos 1950", "color": false, "item": "Babieson1950"},
+ {"id": "dfd_cars",    "src": "Designfo1956.mp4",          "ss": 369.25, "dur": 2.6, "film": "Design for Dreaming", "year": 1956, "color": true, "item": "Designfo1956"},
+ {"id": "dfd_food",    "src": "Designfo1956.mp4",          "ss": 231.6, "dur": 4.6, "film": "Design for Dreaming", "year": 1956, "color": true, "item": "Designfo1956"},
+ {"id": "jprom",       "src": "JuniorPr1946.mp4",          "ss": 796.0, "dur": 2.6, "film": "Junior Prom", "year": 1946, "color": true, "item": "JuniorPr1946"},
+ {"id": "prom61",      "src": "PromItsA1961.mp4",          "ss": 561.0, "dur": 3.0, "film": "The Prom: It's a Pleasure!", "year": 1961, "color": true, "item": "PromItsA1961"},
+ {"id": "dd_dial",     "src": "DatingDo1949.mp4",          "ss": 258.5, "dur": 3.6, "film": "Dating: Do's and Don'ts", "year": 1949, "color": true, "item": "DatingDo1949"},
+ {"id": "wtd_bike",    "src": "WhattoDo1950.mp4",          "ss": 355.2, "dur": 3.0, "film": "What to Do on a Date", "year": 1950, "color": false, "item": "WhattoDo1950"},
+ {"id": "dd_card",     "src": "DatingDo1949.mp4",          "ss": 283.5, "dur": 0.5, "film": "Dating: Do's and Don'ts", "year": 1949, "color": true, "item": "DatingDo1949"},
+ {"id": "dwyf_title",  "src": "DateWith1950.mp4",          "ss": 1.5,   "dur": 0.5, "film": "A Date With Your Family", "year": 1950, "color": false, "item": "DateWith1950"},
+ {"id": "gtr_a",       "src": "GreatTrainRobbery1903.mp4", "ss": 98.0,  "dur": 2.6, "film": "The Great Train Robbery", "year": 1903, "color": false, "crop": "960:720:160:0", "item": "TheGreatTrainRobbery1903"},
+ {"id": "gtr_b",       "src": "GreatTrainRobbery1903.mp4", "ss": 14.0,  "dur": 3.0, "film": "The Great Train Robbery", "year": 1903, "color": false, "crop": "960:720:160:0", "item": "TheGreatTrainRobbery1903"},
+ {"id": "gtr_b2",      "src": "GreatTrainRobbery1903.mp4", "ss": 185.90, "dur": 2.8, "film": "The Great Train Robbery", "year": 1903, "color": false, "crop": "960:720:160:0", "item": "TheGreatTrainRobbery1903"},
+ {"id": "gtr_c",       "src": "GreatTrainRobbery1903.mp4", "ss": 290.0, "dur": 3.0, "film": "The Great Train Robbery", "year": 1903, "color": false, "crop": "960:720:160:0", "item": "TheGreatTrainRobbery1903"},
+ {"id": "gtr_d",       "src": "GreatTrainRobbery1903.mp4", "ss": 595.0, "dur": 1.6, "film": "The Great Train Robbery", "year": 1903, "color": false, "crop": "960:720:160:0", "item": "TheGreatTrainRobbery1903"},
+ {"id": "gtr_e",       "src": "GreatTrainRobbery1903.mp4", "ss": 532.0, "dur": 4.4, "film": "The Great Train Robbery", "year": 1903, "color": false, "crop": "960:720:160:0", "item": "TheGreatTrainRobbery1903"},
+ {"id": "dwyf_table",  "src": "DateWith1950.mp4",          "ss": 487.5, "dur": 4.2, "film": "A Date With Your Family", "year": 1950, "color": false, "item": "DateWith1950"},
+ {"id": "dwyf_table2", "src": "DateWith1950.mp4",          "ss": 553.0, "dur": 2.8, "film": "A Date With Your Family", "year": 1950, "color": false, "item": "DateWith1950"},
+ {"id": "gtr_loco",    "src": "GreatTrainRobbery1903.mp4", "ss": 393.0, "dur": 4.4, "film": "The Great Train Robbery", "year": 1903, "color": false, "crop": "960:720:160:0", "item": "TheGreatTrainRobbery1903"},
+ {"id": "dfd_future",  "src": "Designfo1956.mp4",          "ss": 503.6, "dur": 4.6, "film": "Design for Dreaming", "year": 1956, "color": true, "item": "Designfo1956"},
+ {"id": "honey",       "src": "OnceUpon1956_edit.mp4",     "ss": 450.80, "dur": 3.8, "film": "Once Upon a Honeymoon", "year": 1956, "color": true, "item": "OnceUpon1956"}
+]

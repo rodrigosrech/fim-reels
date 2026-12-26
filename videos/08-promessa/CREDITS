@@ -1,0 +1,73 @@
+«Promessa quebrada» — fim. (Criativo 08)
+Roteiro aprovado em roteiros/08-promessa.md (26/12/2026, "Aprovar e liberar", versão documentário): o corte de podcast sobre os
+algoritmos dos apps de namoro, frase por frase e na ordem, em português, sem palavrões; a parte do fim. só no final.
+Um minidocumentário vertical: filmes de arquivo em domínio público, manchetes e números reais (cada um com veículo, data ou fonte),
+um mapa-múndi e reconstituições em 3D com os bonecos de massinha do Criativo 07 para o que nenhum filme mostra.
+Vídeo vertical 1080×1920, 24 fps, ≈1min54. Imagem, trilha e mixagem feitas em código.
+
+Terceiros usados no filme
+-------------------------
+Filmes de arquivo (domínio público; Internet Archive, archive.org)
+  Prelinger Archives, marcados como domínio público (Creative Commons Public Domain) no Internet Archive:
+    [Babies on Parade], cinejornal Universal-International, anos 1950 (archive.org/details/Babieson1950)
+    Design for Dreaming, MPO Productions, 1956 (archive.org/details/Designfo1956)
+    Junior Prom, Simmel-Meservey, 1946 (archive.org/details/JuniorPr1946)
+    The Prom: It's a Pleasure!, Jam Handy Organization, 1961 (archive.org/details/PromItsA1961)
+    Dating: Do's and Don'ts, Coronet Instructional Films, 1949 (archive.org/details/DatingDo1949)
+    What to Do on a Date, Coronet Instructional Films, 1950 (archive.org/details/WhattoDo1950)
+    A Date With Your Family, Simmel-Meservey, 1950 (archive.org/details/DateWith1950)
+    Once Upon a Honeymoon, Jerry Fairbanks Productions, 1956 (archive.org/details/OnceUpon1956)
+  The Great Train Robbery, Edwin S. Porter / Edison Manufacturing Co., 1903: domínio público pela idade
+    (archive.org/details/TheGreatTrainRobbery1903)
+  Os trechos (início e duração de cada um) estão em footage.json; nenhum close de rosto foi escolhido de propósito: planos abertos,
+  objetos, mãos, cartões de título. O filme não diz quem são as pessoas dos filmes.
+
+Mapa
+  Natural Earth, países 1:110m (naturalearthdata.com), domínio público: src/worldmap.js (projeção equiretangular, feita para este filme).
+
+Tipografia
+  Newsreader — The Newsreader Project Authors (Production Type, github.com/productiontype/Newsreader): manchetes, números, palavras,
+    a wordmark e os selos dos apps
+  Inter — The Inter Project Authors (Rasmus Andersson, github.com/rsms/inter): veículos, datas, fontes, a interface do app
+    (arquivos .woff2 do design system do fim.; licenças de github.com/google/fonts)
+  Montserrat — The Montserrat Project Authors (github.com/JulietaUla/Montserrat), via github.com/google/fonts: o título do corte,
+    as legendas e as etiquetas
+  SIL Open Font License 1.1 (textos completos em fonts/)
+
+3D
+  three.js (MIT License): o canto do podcast, a caixa do rato, a balada e a torre de celulares, a mesa de hoje; com o
+  pós-processamento da biblioteca (oclusão ambiente, profundidade de campo, bloom, vinheta).
+
+Voz (narração sintetizada)
+  Gemini TTS (Google), modelo gemini-3.8-flash-tts, voz "Charon", gerada pela Gemini API (plano gratuito),
+  sujeita aos Termos de Serviço da Gemini API. Texto e direção de voz em voice/script_gemini.json.
+
+Instrumentos (amostras), todos CC0 1.0 (domínio público)
+  VS Chamber Orchestra: Community Edition (Versilian Studios) — piano vertical, violino, violinos, violas, violoncelos, contrabaixo,
+    trompa, trombone, tuba, tímpanos, bumbo sinfônico
+  Versilian Community Sample Library (Versilian Studios) — gran cassa, harpa, glockenspiel, marimba, vibrafone
+  FreePats project (freepats.zenvoid.org) — kalimba
+  (a lista exata dos instrumentos usados sai em out/instruments.txt a cada build)
+
+Efeitos sonoros (os cortes do filme, os bipes de gravação, os perfis passando, o contador, a fita que para, a tela que trinca, as teclas,
+o envio): tons puros (senoides) sintetizados em código para este filme, e notas dos instrumentos acima. Sem ruído, sopro ou chiado.
+
+Notícias e dados citados na tela
+  "Número de nascimentos cai 5,8% em 2024; sexto recuo consecutivo" — Agência Brasil, 10/12/2025 (IBGE, Estatísticas do Registro Civil
+    2024: 2.376.901 nascimentos ocorridos em 2024, contra 2.523.267 em 2023).
+    agenciabrasil.ebc.com.br/geral/noticia/2025-12/numero-de-nascimentos-cai-58-em-2024-sexto-recuo-consecutivo
+  "Filhos por mulher no mundo: 3,31 (1990) → 2,25 (2024)" — ONU, World Population Prospects 2024.
+  "Coreia do Sul, 2023: 0,72" — Statistics Korea, 28/02/2024 (a menor taxa de fecundidade do mundo).
+  "49% da geração Z se seguram na pista de dança, por medo de serem filmados" — pesquisa LifeStance Health / Dynata, EUA, julho de
+    2026, 1.000 adultos (DJ Mag, 20/10/2026).
+  "Tinder é processado sob acusação de viciar os usuários" — Olhar Digital, 15/02/2024 (ação coletiva de seis usuários contra o Match
+    Group no tribunal federal do Norte da Califórnia, de 14/02/2024; a empresa chamou a ação de "ridícula").
+  O contador de visualizações da balada (12.480) é ilustrativo: faz parte da reconstituição.
+  As manchetes estão no texto original, sem logo nem página do veículo.
+
+Marca
+  fim. — design system v7 (ajuste de 25/11, Cauã): cores, tipografia, grão, regras de logo e de movimento.
+  Wordmark "fim.": arquivo oficial (brand/wordmark-offwhite.svg), desenhado no filme a partir dos próprios traços do arquivo
+  (tools/brand.py → src/brand.js). O vídeo assina só com a wordmark.
+  Apps: selos com as siglas em Newsreader itálico ("Ig", "Yt", "Tt", "Fb"), como no design system; nenhum logo real de plataforma.
+  App de namoro e feed de anúncios: genéricos, perfis sem rosto e sem nome, nenhuma marca real.
