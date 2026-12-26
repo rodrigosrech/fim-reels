@@ -1,0 +1,50 @@
+«Números» — fim. (Criativo 07)
+Roteiro aprovado em roteiros/07-numeros.md (26/12/2026): adaptação da ideia "e se você acordasse amanhã com um número em cima de
+cada coisa" para uma reflexão sobre o feed infinito, com a chamada do app fim. antes da parte que libera quem assiste; perfis
+genéricos (nenhuma pessoa real); sem palavrões; mixagem sem ruído.
+O primeiro criativo todo em 3D: um quarto flutuante, um manequim, números em etiquetas sobre os objetos. Paleta do fim. com um pouco
+mais de cor (o "meio" aprovado em 26/12): parede azul-ardósia, edredom terracota, jaqueta mostarda, tapete verde; Perda e Ganho só nos
+números; o feed é o único lugar saturado.
+Vídeo vertical 1080×1920, 30 fps, ≈1min55. Imagem, trilha e mixagem feitas em código.
+
+Terceiros usados no filme
+-------------------------
+Tipografia
+  Newsreader — The Newsreader Project Authors (Production Type, github.com/productiontype/Newsreader): a wordmark e os selos dos apps
+  Inter — The Inter Project Authors (Rasmus Andersson, github.com/rsms/inter): a interface do app e o campo de comentário
+    (arquivos .woff2 do design system do fim.; licenças de github.com/google/fonts)
+  Montserrat — The Montserrat Project Authors (github.com/JulietaUla/Montserrat), via github.com/google/fonts: legendas e etiquetas
+  SIL Open Font License 1.1 (textos completos em fonts/)
+
+3D
+  three.js (MIT License): o quarto, o manequim, o celular, o feed, a estrada de Harvard; com o pós-processamento da biblioteca
+  (oclusão ambiente, profundidade de campo, bloom, vinheta).
+
+Voz (narração sintetizada)
+  Gemini TTS (Google), modelo gemini-3.8-flash-tts, voz "Charon", gerada pela Gemini API (plano gratuito),
+  sujeita aos Termos de Serviço da Gemini API. Texto e direção de voz em voice/script_gemini.json.
+
+Instrumentos (amostras), todos CC0 1.0 (domínio público)
+  VS Chamber Orchestra: Community Edition (Versilian Studios) — piano vertical, violino, violinos, violas, violoncelos, contrabaixo,
+    trompa, trombone, tuba, tímpanos, bumbo sinfônico
+  Versilian Community Sample Library (Versilian Studios) — gran cassa, harpa, glockenspiel, marimba, vibrafone
+  FreePats project (freepats.zenvoid.org) — kalimba
+  (a lista exata dos instrumentos usados sai em out/instruments.txt a cada build)
+
+Efeitos sonoros (etiquetas, contador, gaveta, tampa do notebook, rolagem do feed, tela desligando, teclas, envio): tons puros
+(senoides) sintetizados em código para este filme, e notas dos instrumentos acima. Sem ruído, sopro ou chiado.
+
+Dados citados
+  "A gente olha pro celular 78 vezes por dia": Deloitte, Global Mobile Consumer Survey 2015, Brasil (2 mil entrevistados).
+    A conta do filme (78 × 365 × 50 = 1.423.500) é nossa: 50 anos é, mais ou menos, o que falta para quem tem 25, com a
+    expectativa de vida no Brasil de cerca de 76 anos (IBGE, Tábua Completa de Mortalidade).
+  "Por mais de 85 anos" e "o que mais fazia alguém se sentir realizado… era com quem a pessoa passava o tempo": Harvard Study of Adult Development (Harvard
+    Medical School / Massachusetts General Hospital, desde 1938); Waldinger, R. e Schulz, M. (2023), "The Good Life", Simon & Schuster.
+  Os outros números (312, 24, 4.092, 7, 3.650, 2.920, 1.095) são ilustrativos, como no roteiro.
+
+Marca
+  fim. — design system v7 (ajuste de 25/11, Cauã): cores, tipografia, grão, regras de logo e de movimento.
+  Wordmark "fim.": arquivo oficial (brand/wordmark-offwhite.svg), desenhado no filme a partir dos próprios traços do arquivo
+  (tools/brand.py → src/brand.js). O vídeo assina só com a wordmark.
+  Apps: selos com as siglas em Newsreader itálico ("Ig", "Yt", "Tt", "Fb"), como no design system; nenhum logo real de plataforma.
+  Perfis no feed: genéricos, avatares sem rosto, sem nome de pessoa real.
