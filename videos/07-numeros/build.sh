@@ -58,7 +58,7 @@ STEMS=1 "$PY" "$HERE/mix.py"                      # STEMS: out/stem_*.wav too, f
 sh "$HERE/tools/master.sh" "$HERE/out/video.mp4" "$HERE/out/mix.wav" "$HERE/$NAME.mp4"      # −14 LUFS (fixed gain + limiter; see tools/master.sh), no grain
 
 # reading time of every on-screen text
-node core/render/readcheck.mjs "$HERE" --size $SIZE > "$HERE/out/readcheck.txt" || { cat "$HERE/out/readcheck.txt"; echo "✗ readcheck: texto rápido demais na tela (out/readcheck.txt)"; exit 1; }
+node core/render/readcheck.mjs "$HERE" --size $SIZE --q nogl=1 > "$HERE/out/readcheck.txt" || { cat "$HERE/out/readcheck.txt"; echo "✗ readcheck: texto rápido demais na tela (out/readcheck.txt)"; exit 1; }
 echo "readcheck ok"
 
 # poster: the wide room with a number over every object, the caption "Não é o preço." (POSTER_T s)

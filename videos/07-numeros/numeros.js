@@ -100,7 +100,7 @@ function tagW(t, p, s, col, t0, o = {}) {
   const q = project(p); if (q.z > 1 || t < t0) return;
   const k = (o.k ?? 1) * tagPop(t - t0) * clamp(Math.pow((o.dRef ?? 13) / q.d, .35), .55, o.max ?? 1.6) * (o.mul ?? 1);
   const a = clamp((t - t0) * 8) * (o.a ?? 1);
-  tag(q.x + (o.dx ?? 0), q.y + 4 * Math.sin(t * 2 + (o.ph ?? 0)), s, col, k, a, o);
+  tag(clamp(q.x + (o.dx ?? 0), 120, 960), q.y + 4 * Math.sin(t * 2 + (o.ph ?? 0)), s, col, k, a, o);   // never off the sides
 }
 
 // ============================================================ moods ============================================================
@@ -236,14 +236,14 @@ function figIdle(t) { return .006 * Math.sin(t * 2.1); }
 
 // ---------- 3 · l05: the favourite jacket 24, the bed 4.092 ----------
 {
-  const t24 = wd('l05', 'vinte') - .05, tCama = wd('l05', 'cama'), t4092 = wd('l05', 'quatro mil') - .05;
+  const t24 = wd('l05', 'vinte') - .05, tMove = t24 + 1.7, t4092 = tMove + .3;   // each tag in frame long enough to read (readcheck)
   shot('jacket', T0('l05') - .1, t => {
     worlds('room'); mood('dawn'); resetRoom(); setLaptop(1); setPlace(0, 0, -.6, 2.4);
-    const lk = V3(JACKET.x, 1.25, JACKET.z).lerp(V3(BED.x, .55, BED.z), eio(seg(t, tCama - .4, tCama + .2)));
+    const lk = V3(JACKET.x, 1.25, JACKET.z).lerp(V3(BED.x, .55, BED.z), eio(seg(t, tMove - .3, tMove + .3)));
     chair.rotation.y = lerp(0, -1.0, eio(seg(t, T0('l05') - .1, T0('l05') + .6)));
     pose({ ...SEAT, yaw: seatYaw(), lean: .02, look: lk, R: null, L: null });
-    orbit(track(t, [[T0('l05') - .1, CK(V3(JACKET.x + .1, 1.2, JACKET.z + .3), .36, .16, 3.3, 30, 12, 6)], [tCama - .45, CK(V3(JACKET.x + .2, 1.18, JACKET.z + .3), .32, .16, 3.1, 30, 12, 6)],
-      [tCama + .35, CK(V3(BED.x + .25, .72, BED.z + .1), .52, .34, 3.1, 30, 12, 6)], [T0('l06'), CK(V3(BED.x + .3, .72, BED.z + .1), .6, .36, 2.9, 30, 12, 6)]]));
+    orbit(track(t, [[T0('l05') - .1, CK(V3(JACKET.x + .1, 1.42, JACKET.z + .3), .36, .12, 3.3, 30, 12, 6)], [tMove, CK(V3(JACKET.x + .2, 1.4, JACKET.z + .3), .32, .12, 3.1, 30, 12, 6)],
+      [tMove + .4, CK(V3(BED.x + .25, .72, BED.z + .1), .52, .34, 3.1, 30, 12, 6)], [T0('l06') + .98, CK(V3(BED.x + .3, .72, BED.z + .1), .6, .36, 2.9, 30, 12, 6)]]));
     tagW(t, A.jacket, '24', tagCol(24), t24, { dRef: 2.2, pass: false, max: 1.3 });
     tagW(t, A.bed, '4.092', tagCol(4092), t4092, { dRef: 2.4, pass: false, max: 1.3 });
   });
@@ -254,7 +254,7 @@ function figIdle(t) { return .006 * Math.sin(t * 2.1); }
 {
   const tSee = wd('l06', 'cartão') - .1, t7 = wd('l06', 'sete') - .05, t7b = wd('l06', 'sete', 1), tMais = wd('l06', 'mais'), tGrab = wd('l06', 'vezes', 1) - .1, tAcabou = wd('l06', 'acabou');
   const tOpen0 = tMais, tOpen1 = tMais + .35, tDrop = tGrab + .5, tShut0 = tAcabou - .05, tShut1 = tAcabou + .3;
-  shot('card', T0('l06') - .1, t => {
+  shot('card', T0('l06') + .98, t => {
     worlds('room'); mood('dawn'); resetRoom(); setLaptop(1); setPlace(-1, 0, -.3, 1.6);
     const dOpen = .22 * ss(seg(t, tOpen0, tOpen1)) * (1 - ss(seg(t, tShut0, tShut1)));
     drawer.position.x = -1.42 + dOpen;
@@ -277,7 +277,7 @@ function figIdle(t) { return .006 * Math.sin(t * 2.1); }
 const PH_N = 1423500;
 {
   const tLook = wd('l07', 'olha') - .25, tPick = tLook + .5, tSw0 = tPick + .1, tSw1 = tPick + .9, tC0 = wd('l07', 'subir') - .25, tC1 = wd('l08', 'vezes') - .05;
-  const tConta = wd('l09', 'conta'), t78 = wd('l09', 'setenta') - .05, tDia = wd('l09', 'por dia') - .05, t50 = wd('l09', 'cinquenta') - .05, tIsso = wd('l09', 'dá isso') - .05;
+  const tConta = wd('l09', 'conta'), t78 = wd('l09', 'setenta') - .05, tDia = wd('l09', 'por dia') - .05, t50 = wd('l09', 'cinquenta') - .3, tIsso = wd('l09', 'dá isso') - .05;
   const tPesq = wd('l09', 'pesquisa') - .1, tDive0 = T0('l10') - .2, tDive1 = wd('l10', 'cada') - .1;
   LINE.phone = { tC0, tC1 };
   shot('phone', T0('l07') - .15, t => {
@@ -305,21 +305,21 @@ const PH_N = 1423500;
       const q = project(ph.clone().add(V3(0, .16, 0)));
       const n = t > tC1 ? PH_N : PH_N * Math.pow(eo(seg(t, tC0, tC1)), 1.7);
       const shake = t > tC1 && t < tC1 + .35 ? 7 * Math.sin((t - tC1) * 80) * (1 - seg(t, tC1, tC1 + .35)) : 0, jit = t < tC1 ? 1.2 * Math.sin(t * 61) : 0;
-      const up = eio(seg(t, tConta, tConta + .5)), fade = 1 - seg(t, tDive0 - .3, tDive0);
+      const up = eio(seg(t, tConta, tConta + .5)), fade = 1 - seg(t, tDive1 - .22, tDive1 - .02);
       const sa = up * fade;
       if (sa > 0) { g.save(); const gb = g.createLinearGradient(0, 600, 0, 1120); gb.addColorStop(0, 'rgba(23,22,20,0)'); gb.addColorStop(.25, `rgba(23,22,20,${.72 * sa})`);
         gb.addColorStop(.75, `rgba(23,22,20,${.72 * sa})`); gb.addColorStop(1, 'rgba(23,22,20,0)'); g.fillStyle = gb; g.fillRect(0, 600, 1080, 520); g.restore(); }
       const X = lerp(q.x, 540, up), Y = lerp(q.y, 1030, up), k = lerp(1.2 + .1 * tagPop(t - tC1) * (t > tC1), 1.3, up) * (up > 0 ? 1 : tagPop(t - tC0));
       tag(X + shake + jit, Y, fmt(n), C3.loss, k * (1 + .12 * bell(t, tIsso, tIsso + .45)), clamp((t - tC0) * 8) * fade, { id: 'counter', noText: t < tC1, pass: false });
-      const eq = [[t78, '78', 'por dia'], [tDia + .35, '365', 'dias'], [t50, '50', 'anos']];
+      const eq = [[t78, '78', 'por dia'], [tDia + .1, '365', 'dias'], [t50, '50', 'anos']];
       const ex = [290, 540, 790], ey = 760;
       eq.forEach(([t0, s, sub], i) => { if (t < t0) return; tag(ex[i], ey + 4 * Math.sin(t * 2 + i), s, tagCol(+s), 1.12 * tagPop(t - t0), clamp((t - t0) * 8) * fade, { sub, id: 'eq' + s, pass: false }); });
-      [[tDia + .35, 415, '×', ey - 52], [t50, 665, '×', ey - 52], [tIsso, 540, '=', ey + 108]].forEach(([t0, x, c, y]) => { if (t > t0) { g.save(); g.globalAlpha = clamp((t - t0) * 6) * fade; g.font = '800 52px Montserrat'; g.fillStyle = C3.stone; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(c, x, y); g.restore(); } });
+      [[tDia + .1, 415, '×', ey - 52], [t50, 665, '×', ey - 52], [tIsso, 540, '=', ey + 108]].forEach(([t0, x, c, y]) => { if (t > t0) { g.save(); g.globalAlpha = clamp((t - t0) * 6) * fade; g.font = '800 52px Montserrat'; g.fillStyle = C3.stone; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(c, x, y); g.restore(); } });
       if (t > tPesq) text('Pesquisa Deloitte, Brasil, 2015', 540, ey + 48, { size: 26, w: 500, col: C.pedra, align: 'center', a: clamp((t - tPesq) * 5) * fade, id: 'fonte' });
     }
   });
   sfx(tPick, 'pick'); sfx(tSw0, 'swivel', { d: tSw1 - tSw0 }); sfx(tC0, 'count', { d: tC1 - tC0 }); sfx(tC1, 'counthit');
-  sfx(tConta, 'pulse'); sfx(t78, 'eq', { k: 0 }); sfx(tDia + .35, 'eq', { k: 1 }); sfx(t50, 'eq', { k: 2 }); sfx(tIsso, 'equals'); sfx(tDive0, 'dive', { d: tDive1 - tDive0 });
+  sfx(tConta, 'pulse'); sfx(t78, 'eq', { k: 0 }); sfx(tDia + .1, 'eq', { k: 1 }); sfx(t50, 'eq', { k: 2 }); sfx(tIsso, 'equals'); sfx(tDive0, 'dive', { d: tDive1 - tDive0 });
 }
 
 // ---------- 6 · l10: inside the phone: every profile has a number ----------
@@ -342,11 +342,11 @@ const PROF = [{ i: 4, n: 3650, kind: 'star' }, { i: 8, n: 2920, kind: 'ball' }, 
     orbit(CK(V3(FEED_X, 1.14, 0), .32 - .12 * seg(t, t0, T1('l10')), .06, 3.1, 32, 8, 5));
     POSTS.forEach((m, i) => {
       const d = i - S; if (Math.abs(d) > 1.6) return; const prof = PROF.find(p => p.i === i), p = m.position.clone().add(V3(FEED_X, .33, 0));
-      if (prof) { const tt = [tI$, tJ$, tE$][PROF.indexOf(prof)]; tagW(t, p, fmt(prof.n), C3.loss, tt, { dRef: 3.1, max: 1.5, k: 1.25, pass: false, a: 1 - clamp((Math.abs(d) - .6) * 3) }); }
+      if (prof) { const tt = [tI, tJ, tE][PROF.indexOf(prof)] - .03; tagW(t, p, fmt(prof.n), C3.loss, tt, { dRef: 3.1, max: 1.5, k: 1.25, pass: false, a: 1 - clamp((Math.abs(d) - .6) * 3) }); }
       else if (RAND[i]) tagW(t, p, fmt(RAND[i]), C3.loss, t0 + .05, { dRef: 3.1, max: 1, k: .8, a: .75 * (1 - clamp((Math.abs(d) - .5) * 2)), ph: i });
     });
   });
-  sfx(t0, 'scroll', { d: tI - t0 }); [tI, tJ, tE].forEach((x, i) => sfx(x, 'stop', { k: i })); [tI$, tJ$, tE$].forEach((x, i) => sfx(x, 'tag', { k: 6 + i, big: 1, low: 1 }));
+  sfx(t0, 'scroll', { d: tI - t0 }); [tI, tJ, tE].forEach((x, i) => sfx(x, 'stop', { k: i })); [tI, tJ, tE].forEach((x, i) => sfx(x - .03, 'tag', { k: 6 + i, big: 1, low: 1 }));
   sfx(tJ - .35, 'scroll', { d: .35 }); sfx(tE - .35, 'scroll', { d: .35 });
 }
 
@@ -639,6 +639,7 @@ function grain(a = .7) { if (!GRAIN) return; g.save(); g.globalCompositeOperatio
 // ============================================================ a frame ============================================================
 SHOTS.sort((a, b) => a.t0 - b.t0);
 let SKIP3D = false;
+const NOGL = new URLSearchParams(location.search).get('nogl') === '1';   // the reading check: the text boxes come from the camera maths, the picture isn't needed
 function frame(t) {
   const i = SHOTS.findLastIndex(s => s.t0 <= t + 1e-9), sh = SHOTS[Math.max(0, i)];
   g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, 1080, 1920);
@@ -650,7 +651,7 @@ function frame(t) {
     return;
   }
   sh.draw(t);
-  if (!SKIP3D) post.composer.render();
+  if (!SKIP3D && !NOGL) post.composer.render();
   if (REFLECT && !QS.get('noglass')) reflectGlass(t);
   captions(t);
 }
