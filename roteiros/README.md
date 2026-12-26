@@ -12,6 +12,8 @@ Um arquivo por criativo, com o número na frente. Roteiro novo: `NN-nome.md`, no
 | 03 «O centro» | `03-o-centro.md` | aprovado e entregue | a bala e a espada; tradução fiel + o fechamento do fim. |
 | 04 «O tubo» | `04-o-tubo.md` | aprovado e entregue | primeiro com gancho 3D de experimento |
 | 05 «Desliga» | `05-desliga.md` | aprovado e entregue (v2 no design system) | **o modelo do kit**: ritmo 1,5×, CTA no meio |
+| 06 «Trampolim» | `06-trampolim.md` | entregue, aguardando aprovação (branch `video/06-trampolim`) | a bala na cama elástica; impacto explosivo na virada |
+| 07 «Números» | `07-numeros.md` | roteiro para aprovação (branch `video/07-numeros`) | todo em 3D: um número em cima de cada objeto do quarto; o do celular é absurdo |
 
 ## O texto do fim. que já foi aprovado (pode repetir em todo vídeo)
 - «Por isso a gente criou o fim: um aplicativo que tira os Reels, os Shorts e o "Para você" do Instagram, do YouTube, do TikTok e do Facebook.»
