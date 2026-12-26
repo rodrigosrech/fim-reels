@@ -1,4 +1,4 @@
-# Criativo 07 — "Números" (roteiro para aprovação)
+# Criativo 07 — "Números" (roteiro aprovado em 26/12/2026: "sim", versão completa, perfis genéricos)
 
 Base: o Reels enviado em 26/12/2026 ("What if you woke up tomorrow, and above every object in your room, you could see a number…").
 Desta vez os sócios pediram uma **adaptação**, não uma tradução fiel:

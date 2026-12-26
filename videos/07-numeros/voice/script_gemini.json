@@ -1,0 +1,117 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Charon",
+ "tag": "[fast, intense, direct]",
+ "tag_fim": "[fast, warm, clear]",
+ "profile": "# AUDIO PROFILE\nA man in his thirties from São Paulo, Brazil, talking straight to the camera late at night, close to the microphone, like a friend who ran out of patience with you.\n\n## THE SCENE\nA viral late-night video. He talks to the one person still scrolling in bed who knows they should be asleep. Direct, a little impatient, half-joking, never aggressive, never an announcer.\n\n### DIRECTOR'S NOTES\nLanguage: natural, everyday Brazilian Portuguese from São Paulo, informal (tá, pra, né), the rhythm of someone talking off the cuff.\nPace: FAST. He talks quickly and with energy, like a social-media video sped up: words tight together, only short breaths between sentences, no long pauses, but every word still clear.\nDelivery: punchy and conversational, a little weight on salvar, se liga, favor, desliga, errando.\n{extra}Speak every word of the transcript, in order, without skipping or adding words.\n\n#### TRANSCRIPT\n",
+ "chunks": [
+  {
+   "id": "A",
+   "tag": "[fast, intimate, storytelling]",
+   "lines": [
+    {
+     "id": "l01",
+     "text": "E se amanhã você acordasse e, em cima de cada objeto do seu quarto, desse pra ver um número?"
+    },
+    {
+     "id": "l02",
+     "text": "Não é o preço. Não é a idade. É quantas vezes você ainda vai usar aquilo na vida."
+    },
+    {
+     "id": "l03",
+     "text": "Você abre o notebook, e em cima dele tem um numerozinho brilhando: trezentos e doze."
+    },
+    {
+     "id": "l04",
+     "text": "Você pisca. Continua lá."
+    },
+    {
+     "id": "l05",
+     "text": "A sua jaqueta favorita tem vinte e quatro. A sua cama, quatro mil e noventa e dois."
+    },
+    {
+     "id": "l06",
+     "text": "Aí você vê o cartão da academia em cima da mesa: sete. Você assinou faz um ano. Sete vezes. Mais sete vezes, e acabou."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "tag": "[fast, intense, direct]",
+   "lines": [
+    {
+     "id": "l07",
+     "text": "Aí você olha pro celular. E o número dele não para de subir."
+    },
+    {
+     "id": "l08",
+     "text": "Um milhão, quatrocentas e vinte e três mil e quinhentas vezes."
+    },
+    {
+     "id": "l09",
+     "text": "Isso não é mágica. É conta. Uma pesquisa no Brasil mostrou que a gente olha pro celular setenta e oito vezes por dia. Em cinquenta anos, dá isso."
+    },
+    {
+     "id": "l10",
+     "text": "E dentro dele, cada perfil também tem um número. A influencer que você nem conhece: três mil seiscentos e cinquenta. O jogador: dois mil novecentos e vinte. O perfil do ex: mil e noventa e cinco."
+    },
+    {
+     "id": "l11",
+     "text": "Aí a tela apaga. E no reflexo, em cima de você, também tem um número. O menor de todos."
+    },
+    {
+     "id": "l12",
+     "text": "Quantas vezes você vai olhar pro perfil dos outros, e quantas vezes você vai começar a olhar pra você?"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "tag": "[fast, warm, clear]",
+   "lines": [
+    {
+     "id": "l13",
+     "text": "Por isso a gente criou o fim: um aplicativo que tira os Reels, os Shorts e o \"Para você\" do Instagram, do YouTube, do TikTok e do Facebook."
+    },
+    {
+     "id": "l14",
+     "text": "O Direct, os amigos e quem você segue continuam lá. Só sai o feed infinito."
+    },
+    {
+     "id": "l15",
+     "text": "Comenta FIM aqui embaixo, que a gente te manda o link da fila de espera no Direct."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "tag": "[fast, intimate, storytelling]",
+   "lines": [
+    {
+     "id": "l16",
+     "text": "O violão velho no canto tem um. Você fica um tempão sentado na cama, olhando pra esse um."
+    },
+    {
+     "id": "l17",
+     "text": "Mas aí, na sexta, você pega o violão pela primeira vez em meses. Toca um acorde. Fica horrível. Mas você continua."
+    },
+    {
+     "id": "l18",
+     "text": "Por mais de oitenta e cinco anos, pesquisadores de Harvard acompanharam centenas de pessoas, da adolescência até a velhice. E o que mais fazia alguém se sentir realizado não era dinheiro, nem status, nem talento. Era com quem a pessoa passava o tempo."
+    },
+    {
+     "id": "l19",
+     "text": "Um ano depois, você acorda, e os números sumiram. Mas você percebe uma coisa: eles sempre estiveram lá. No seu notebook, nas suas roupas, no celular na sua mão agora."
+    },
+    {
+     "id": "l20",
+     "text": "E a maioria desses números é menor do que você imagina."
+    },
+    {
+     "id": "l21",
+     "text": "Então me diz: em qual objeto você teria medo de ver o número? E o que você vai fazer sobre isso hoje? Me conta nos comentários. E comenta FIM, que a gente te manda o link da fila de espera."
+    }
+   ]
+  }
+ ]
+}
