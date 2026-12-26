@@ -329,6 +329,27 @@ sp = np.convolve(vmask, np.ones(int(.5 * SR)) / int(.5 * SR), 'same')[:len(vmask
 wb = wdb(bus); ok = sp & (wb > -70)                 # (the windows where the music is cut out are left out of the median)
 gap = np.median(wdb(voice)[ok] - wb[ok])
 voice *= 10 ** ((VDB - gap) / 20)
+# scene by scene: the music steps back where it covers the voice (the drive under the phone and the feed, the fim. part, Harvard),
+# measured like ferramentas/checagens/checar.py mix (30 ms frames, the frames where he speaks), so every scene ends near VSC dB
+VSC = float(os.environ.get('VSC', 7.8))
+def scene_gaps(v, b):
+    F = int(.03 * SR); n = min(len(v), len(b)) // F; vm, bm = v[:n * F].mean(1), b[:n * F].mean(1)
+    ve = np.sqrt((vm.reshape(n, F) ** 2).mean(1)); be = np.sqrt((bm.reshape(n, F) ** 2).mean(1))
+    act = 20 * np.log10(ve + 1e-9) > 20 * np.log10(np.percentile(ve, 99)) - 20
+    sc = sorted(SC.items(), key=lambda x: x[1]) + [('fim', n * F / SR)]; out = []
+    for (sid, t0), (_, t1) in zip(sc, sc[1:]):
+        a_, z_ = int(t0 * SR / F), int(t1 * SR / F); m = act[a_:z_]
+        g_ = None if m.sum() < 5 else 20 * np.log10(np.sqrt(np.mean(ve[a_:z_][m] ** 2)) + 1e-12) - 20 * np.log10(np.sqrt(np.mean(be[a_:z_][m] ** 2)) + 1e-12)
+        out.append((sid, t0, t1, g_))
+    return out
+lev = np.ones(N); rr = int(.3 * SR)
+for sid, t0, t1, g_ in scene_gaps(voice, bus):
+    if g_ is None: continue
+    db = float(np.clip(g_ - VSC, -14, 5))                 # quieter where the voice is covered; louder (≤ 5 dB) where it has room
+    k_ = 10 ** (db / 20); s0, s1 = int(t0 * SR), min(N, int(t1 * SR)); lev[s0:s1] = k_
+lev = np.convolve(np.pad(lev, (rr, rr), mode='edge'), np.ones(rr) / rr, 'same')[rr:-rr][:N]   # 0.3 s ramps across the cuts
+bus = bus * lev[:, None]
+print('voice over music by scene:', ', '.join('%s %.1f' % (sid, g_) for sid, _, _, g_ in scene_gaps(voice, bus) if g_ is not None))
 mix = bus + voice
 tt = np.arange(N) / SR; f = np.clip((DUR - tt) / 1.4, 0, 1) ** 1.3; mix *= f[:, None]
 mix = np.stack([compress(mix[:, 0], thr=.35, ratio=2.2), compress(mix[:, 1], thr=.35, ratio=2.2)], 1)
