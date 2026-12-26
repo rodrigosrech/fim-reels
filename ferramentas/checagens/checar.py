@@ -60,8 +60,25 @@ def _ouvir16(x, meio=(.35, .65)):
 
 NUM = {'1': 'um', '2': 'dois', '3': 'tres', '4': 'quatro', '5': 'cinco', '6': 'seis', '7': 'sete', '8': 'oito', '9': 'nove', '10': 'dez',
        '2026': 'dois mil e vinte e seis', '2027': 'dois mil e vinte e sete'}
+_U = 'zero um dois tres quatro cinco seis sete oito nove dez onze doze treze catorze quinze dezesseis dezessete dezoito dezenove'.split()
+_D = ['', '', 'vinte', 'trinta', 'quarenta', 'cinquenta', 'sessenta', 'setenta', 'oitenta', 'noventa']
+_C = ['', 'cento', 'duzentos', 'trezentos', 'quatrocentos', 'quinhentos', 'seiscentos', 'setecentos', 'oitocentos', 'novecentos']
+def _ate999(n):
+    if n == 100: return 'cem'
+    h, r = divmod(n, 100); p = [_C[h]] if h else []
+    if r: p.append(_U[r] if r < 20 else _D[r // 10] + (' e ' + _U[r % 10] if r % 10 else ''))
+    return ' e '.join(p)
+def por_extenso(n):
+    """um número inteiro em palavras (pt-BR, sem acento): o reconhecedor às vezes escreve '4.092', o roteiro diz 'quatro mil e noventa e dois'"""
+    if n == 0: return 'zero'
+    m, k, r = n // 10**6, n // 1000 % 1000, n % 1000; p = []
+    if m: p.append('um milhao' if m == 1 else _ate999(m) + ' milhoes')
+    if k: p.append('mil' if k == 1 else _ate999(k) + ' mil')
+    if r: p.append(('e ' if p and (r < 100 or r % 100 == 0) else '') + _ate999(r))
+    return ' '.join(p)
 def palavras(s):
     s = unicodedata.normalize('NFD', s.lower()); s = ''.join(c for c in s if unicodedata.category(c) != 'Mn')
+    s = re.sub(r'\d{1,3}(?:\.\d{3})+(?!\d)|\d+', lambda m: NUM.get(m.group(), por_extenso(int(m.group().replace('.', '')))) if len(m.group().replace('.', '')) <= 9 else m.group(), s)
     return ' '.join(NUM.get(w, w) for w in re.sub(r'[^a-z0-9 ]', ' ', s).split()).split()
 
 

@@ -14,7 +14,7 @@ Um arquivo por criativo, com o número na frente. Roteiro novo: `NN-nome.md`, no
 | 05 «Desliga» | `05-desliga.md` | aprovado e entregue (v2 no design system) | **o modelo do kit**: ritmo 1,5×, CTA no meio |
 | 06 «Trampolim» | `06-trampolim.md` | entregue, aguardando aprovação (branch `video/06-trampolim`) | a bala na cama elástica; impacto explosivo na virada |
 | 07 «Números» | `07-numeros.md` | entregue, aguardando aprovação (branch `video/07-numeros`) | todo em 3D: um número em cima de cada objeto do quarto; o do celular é absurdo |
-| 08 «Promessa quebrada» | `08-promessa.md` | roteiro para aprovação (branch `video/08-promessa`) | corte de podcast em estilo documentário (arquivo, notícias, reconstituição em 3D); **o fim. vai no final** |
+| 08 «Promessa quebrada» | `08-promessa.md` | aprovado, em produção (branch `video/08-promessa`) | corte de podcast em estilo documentário (arquivo, notícias, reconstituição em 3D); **o fim. vai no final** |
 
 ## O texto do fim. que já foi aprovado (pode repetir em todo vídeo)
 - «Por isso a gente criou o fim: um aplicativo que tira os Reels, os Shorts e o "Para você" do Instagram, do YouTube, do TikTok e do Facebook.»

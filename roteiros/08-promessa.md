@@ -1,4 +1,4 @@
-# Criativo 08 — "Promessa quebrada" (roteiro para aprovação)
+# Criativo 08 — "Promessa quebrada" (roteiro aprovado em 26/12/2026: "Aprovar e liberar", versão documentário)
 
 Base: o corte de podcast enviado em 26/12/2026, com o texto na tela "the most eye-opening dark truth about dating app algorithms"
 ("I'm 30 years old. Not one of my friends has children…").
